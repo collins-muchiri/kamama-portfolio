@@ -1,4 +1,4 @@
-# Kamama Portfolio - Production-Grade Systems
+# Kamama Portfolio: Production-Grade Systems
 
 *Governance-first portfolio: production-grade systems for governance, AI and enterprise ops; Next.js 16.*
 
@@ -7,10 +7,10 @@
 ---
 
 > **Collins (Muchiri) Kamama** · Solution Architect · Full Stack Developer · Data Scientist
-> Nairobi, Kenya (UTC+3) - available for remote ICA contracts globally.
+> Nairobi, Kenya (UTC+3): available for remote ICA contracts globally.
 
 Portfolio for **Kamama Consulting Solutions**: production-grade systems for governance,
-AI and enterprise operations - built for the UN system, NGOs, government and enterprise
+AI and enterprise operations: built for the UN system, NGOs, government and enterprise
 across East Africa.
 
 **Contact:** [muchiri.collin@aol.com](mailto:muchiri.collin@aol.com) (Founder) ·
@@ -23,15 +23,15 @@ across East Africa.
 | Framework | Next.js 16 (App Router) + TypeScript 5 |
 | UI | Tailwind CSS 4 · shadcn/ui (New York) · framer-motion · lucide-react |
 | Data | Prisma ORM + SQLite (`ContactMessage`, `ReleaseLog`) |
-| Deploy | Vercel (connected to GitHub - auto-deploy on push) |
+| Deploy | Vercel (connected to GitHub: auto-deploy on push) |
 
 ## Views
 
-- **Home** - hero bento, architecture philosophy (Trust & Ingestion → Intelligence →
+- **Home**: hero bento, architecture philosophy (Trust & Ingestion → Intelligence →
   Decision & Action → Deployment & Ops), trust bar, skills bento, featured systems.
-- **Work** - 8 systems across 4 clusters with live GitHub stats and cluster filters.
-- **About** - career timeline, education, certifications, references.
-- **Contact** - qualifying form (project type + budget) + direct lines. Founder email first.
+- **Work**: 8 systems across 4 clusters with live GitHub stats and cluster filters.
+- **About**: career timeline, education, certifications, references.
+- **Contact**: qualifying form (project type + budget) + direct lines. Founder email first.
 
 ## APIs
 
@@ -46,17 +46,17 @@ across East Africa.
 
 Every accepted lead triggers two emails automatically:
 
-1. **Founder notification** - full lead details (name, email, organization, project
+1. **Founder notification**: full lead details (name, email, organization, project
    type, budget, message) sent to `MAIL_TO` (defaults to the founder inbox) with
    `Reply-To` set to the visitor, so replying goes straight to the lead.
-2. **Visitor auto-reply** - branded acknowledgment with a copy of the submitted
+2. **Visitor auto-reply**: branded acknowledgment with a copy of the submitted
    message and a 24-hour response expectation.
 
 Transport is chosen automatically from environment variables (see `.env.example`):
 
 | Transport | When | Setup |
 |---|---|---|
-| Resend | `RESEND_API_KEY` set | Create a free API key at resend.com - recommended on Vercel, zero dependencies |
+| Resend | `RESEND_API_KEY` set | Create a free API key at resend.com: recommended on Vercel, zero dependencies |
 | Log | `MAIL_TRANSPORT=log` | Local QA: renders the full email into the server log |
 | None | nothing configured | Leads are still stored; emails are skipped gracefully |
 
@@ -70,20 +70,20 @@ never fail an accepted lead (the response reports `emailed: true/false`).
 
 ## Security
 
-- **HTTPS** - automatic on Vercel; HSTS is preloaded via response headers
+- **HTTPS**: automatic on Vercel; HSTS is preloaded via response headers
   (`max-age=63072000; includeSubDomains; preload`).
-- **Headers** - Content-Security-Policy (self-only scripts, no framing),
+- **Headers**: Content-Security-Policy (self-only scripts, no framing),
   `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`,
   `Permissions-Policy` (camera/mic/geo off), `poweredByHeader` disabled.
-- **Input validation** - every API body is zod-validated server-side; field
+- **Input validation**: every API body is zod-validated server-side; field
   lengths, enum whitelist and email format enforced.
-- **Abuse protection** - per-IP sliding-window rate limits (contact: 5 per 10 min,
+- **Abuse protection**: per-IP sliding-window rate limits (contact: 5 per 10 min,
   admin: 40 per 10 min) plus honeypot + submit-timing bot traps.
-- **Secrets** - all credentials live in server-side env vars only, never shipped
+- **Secrets**: all credentials live in server-side env vars only, never shipped
   to the client bundle and never committed (`.env*` is gitignored).
-- **Admin inbox** - gated by the `ADMIN_KEY` header check, never authorized when
+- **Admin inbox**: gated by the `ADMIN_KEY` header check, never authorized when
   unset; the key is compared server-side only.
-- **Email safety** - user input is HTML-escaped in all outbound mail templates.
+- **Email safety**: user input is HTML-escaped in all outbound mail templates.
 
 ## Release management (logged + tagged)
 
@@ -111,11 +111,11 @@ bun run dev                  # http://localhost:3000
 
 Environment variables (never committed):
 
-- `DATABASE_URL` - SQLite file path (required)
-- `GITHUB_TOKEN` - GitHub PAT (optional; powers live repo stats + releases feed)
-- `ADMIN_KEY` - admin inbox key (optional; enables the leads API)
-- `RESEND_API_KEY` - email transport (optional; see Email section)
-- `MAIL_FROM`, `MAIL_TO` - sender identity and founder notification inbox
+- `DATABASE_URL`: SQLite file path (required)
+- `GITHUB_TOKEN`: GitHub PAT (optional; powers live repo stats + releases feed)
+- `ADMIN_KEY`: admin inbox key (optional; enables the leads API)
+- `RESEND_API_KEY`: email transport (optional; see Email section)
+- `MAIL_FROM`, `MAIL_TO`: sender identity and founder notification inbox
 
 ## License
 
