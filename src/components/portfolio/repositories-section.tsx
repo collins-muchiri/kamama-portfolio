@@ -32,7 +32,7 @@ function relativePush(iso: string | null): string | null {
 }
 
 /**
- * Full public-repository index for github.com/bucky-ops, fed live by
+ * Full public-repository index for github.com/collins-muchiri, fed live by
  * /api/github/repos (publicRepos). Renders every non-fork repo with
  * description, language, stars, topics and a live-demo link when present.
  */
