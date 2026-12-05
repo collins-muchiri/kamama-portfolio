@@ -11,7 +11,7 @@ import { useGithubData } from "./github-data";
 import { ArchitectureDiagram } from "./architecture-diagram";
 import { ClusterBadge, RepoChipsSkeleton, RepoMetaChip, StarsChip, TagChip } from "./shared";
 
-const GITHUB_BASE = "https://github.com/bucky-ops";
+const GITHUB_BASE = "https://github.com/collins-muchiri";
 
 /** Cartoon bounce curve - elastic overshoot (see the cartoon system spec). */
 const EASE_CARTOON = [0.68, -0.55, 0.27, 1.55] as const;

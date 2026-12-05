@@ -7,6 +7,7 @@ import { projectFilters, projects, type Project, type ProjectCluster } from "@/l
 import { ProjectCard } from "./project-card";
 import { ProjectDialog } from "./project-dialog";
 import { RepositoriesSection } from "./repositories-section";
+import { LearningPlatformsSection } from "./learning-platforms-section";
 import { SectionHeading } from "./shared";
 import { cn } from "@/lib/utils";
 
@@ -62,9 +63,9 @@ export function WorkView({ focusProjectTitle, onConsumeFocus, onDiscuss }: WorkV
     <div className="mx-auto w-full max-w-[1280px] space-y-8 px-5 py-8 md:px-8 md:py-12">
       <section aria-label="Systems and solutions" className="space-y-6">
         <SectionHeading
-          kicker="Portfolio · 8 production systems"
+          kicker={`${projects.length} selected systems`}
           title="Systems & Solutions"
-          subtitle="Grouped by solution cluster - not chronology. Every system ships with architecture, metric, and source."
+          subtitle="Selected engineering work, grouped by solution area. Open a case study to review the problem, architecture, implementation choices and evidence."
         />
 
         {/* Filter pills */}
@@ -135,7 +136,9 @@ export function WorkView({ focusProjectTitle, onConsumeFocus, onDiscuss }: WorkV
           </p>
         </div>
 
-        {/* Every public repo under github.com/bucky-ops, live from the GitHub API */}
+        <LearningPlatformsSection />
+
+        {/* Every public repo under github.com/collins-muchiri, live from the GitHub API */}
         <RepositoriesSection />
       </section>
 

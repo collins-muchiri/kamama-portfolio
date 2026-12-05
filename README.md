@@ -1,6 +1,6 @@
 # Kamama Portfolio: Production-Grade Systems
 
-*Governance-first portfolio: production-grade systems for governance, AI and enterprise ops; Next.js 16.*
+*A portfolio of data products, digital systems and open learning platforms for public service, humanitarian operations and enterprise; Next.js 16.*
 
 ![category](https://img.shields.io/badge/category-web-platform-EC4899?style=flat-square) ![language](https://img.shields.io/badge/language-TypeScript-2563EB?style=flat-square) ![maintenance](https://img.shields.io/badge/maintenance-active-16A34A?style=flat-square) ![repo](https://img.shields.io/badge/repo-kamama--portfolio-111827?style=flat-square)
 
@@ -9,9 +9,9 @@
 > **Collins (Muchiri) Kamama** · Solution Architect · Full Stack Developer · Data Scientist
 > Nairobi, Kenya (UTC+3): available for remote ICA contracts globally.
 
-Portfolio for **Kamama Consulting Solutions**: production-grade systems for governance,
-AI and enterprise operations: built for the UN system, NGOs, government and enterprise
-across East Africa.
+Portfolio for **Kamama Consulting Solutions**: applied data science, digital products,
+humanitarian and public-sector technology, and open learning curricula for the UN system,
+NGOs, government and enterprise across East Africa.
 
 **Contact:** [muchiri.collin@aol.com](mailto:muchiri.collin@aol.com) (Founder) ·
 [kamamamuchiri@yahoo.com](mailto:kamamamuchiri@yahoo.com) · +254 700 845 084
@@ -28,10 +28,24 @@ across East Africa.
 ## Views
 
 - **Home**: hero bento, architecture philosophy (Trust & Ingestion → Intelligence →
-  Decision & Action → Deployment & Ops), trust bar, skills bento, featured systems.
-- **Work**: 8 systems across 4 clusters with live GitHub stats and cluster filters.
+  Decision & Action → Deployment & Ops), trust bar, skills bento, featured systems and five open learning platforms.
+- **Work**: selected engineering systems, five learning platforms, live GitHub stats and solution-cluster filters.
 - **About**: career timeline, education, certifications, references.
 - **Contact**: qualifying form (project type + budget) + direct lines. Founder email first.
+
+## Learning Platforms
+
+Five open, project-led curricula maintained alongside the engineering portfolio.
+
+| Academy | Scope | Course site | Decision-first notes |
+|---|---|---|---|
+| Kamama Data Analysis Academy | 24 units · Python + R | [Open](https://collins-muchiri.github.io/kamama-data-analysis-academy/) | [Notes](https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/DECISION_FIRST_NOTES.md) |
+| AI and ML Course Complete | 27 units · 4 levels | [Open](https://collins-muchiri.github.io/ai-ml-course-complete/) | [Notes](https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/DECISION_FIRST_NOTES.md) |
+| Kamama 2026 R Data Science | 41 modules · 9 stages | [Open](https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/) | [Notes](https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/docs/DECISION_FIRST_NOTES.md) |
+| Power Platform Academy | 14 modules · Power Apps + Power Automate | [Open](https://collins-muchiri.github.io/power-platform-academy/) | [Notes](https://github.com/collins-muchiri/power-platform-academy/blob/main/docs/DECISION_FIRST_NOTES.md) |
+| Humanitarian MEAL Boot Camp | 15 modules · 60 lessons · 20-day intensive + 24-chapter Mastery | [Open](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/) | [Notes](https://collins-muchiri.github.io/humanitarian-meal-bootcamp/decision-first-notes.html) |
+
+Every note begins with an observable learner action, starts from a course artefact, explains the decision in plain language, identifies a common wrong intuition and provides optional formalism for advanced learners.
 
 ## APIs
 

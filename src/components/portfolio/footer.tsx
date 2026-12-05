@@ -64,7 +64,7 @@ export function Footer({ onNavigate }: { onNavigate?: (tab: TabId) => void }) {
             </>
           ) : (
             <a
-              href="https://github.com/bucky-ops/kamama-portfolio/releases"
+              href="https://github.com/collins-muchiri/kamama-portfolio/releases"
               target="_blank"
               rel="noreferrer"
               className="rounded px-1 underline-offset-4 transition-colors hover:text-primary hover:underline"

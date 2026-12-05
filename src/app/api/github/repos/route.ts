@@ -39,7 +39,7 @@ let cache: CacheEntry | null = null;
 
 /**
  * Live GitHub stats for the featured repos + the full public repository list
- * under bucky-ops. Token is server-side only. Falls back gracefully
+ * under collins-muchiri. Token is server-side only. Falls back gracefully
  * (live: false / empty list) when the token is missing or rate-limited.
  */
 export async function GET() {
@@ -69,12 +69,12 @@ export async function GET() {
           forks: 0,
           language: null,
           pushedAt: null,
-          url: `https://github.com/bucky-ops/${repo}`,
+          url: `https://github.com/collins-muchiri/${repo}`,
           live: false,
         };
         try {
           const res = await fetch(
-            `https://api.github.com/repos/bucky-ops/${repo}`,
+            `https://api.github.com/repos/collins-muchiri/${repo}`,
             { headers, signal: AbortSignal.timeout(8000) }
           );
           if (!res.ok) return fallback;
@@ -98,7 +98,7 @@ export async function GET() {
     (async (): Promise<PublicRepo[]> => {
       try {
         const res = await fetch(
-          "https://api.github.com/users/bucky-ops/repos?per_page=100&sort=pushed",
+          "https://api.github.com/users/collins-muchiri/repos?per_page=100&sort=pushed",
           { headers, signal: AbortSignal.timeout(8000) }
         );
         if (!res.ok) return [];
@@ -116,7 +116,7 @@ export async function GET() {
             topics: Array.isArray(r.topics) ? r.topics.map(String).slice(0, 4) : [],
             homepage: typeof r.homepage === "string" && r.homepage ? r.homepage : null,
             pushedAt: typeof r.pushed_at === "string" ? r.pushed_at : null,
-            url: String(r.html_url ?? `https://github.com/bucky-ops/${r.name}`),
+            url: String(r.html_url ?? `https://github.com/collins-muchiri/${r.name}`),
           }));
       } catch {
         return [];
