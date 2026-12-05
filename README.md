@@ -28,8 +28,8 @@ across East Africa.
 ## Views
 
 - **Home**: hero bento, architecture philosophy (Trust & Ingestion → Intelligence →
-  Decision & Action → Deployment & Ops), trust bar, skills bento, featured systems.
-- **Work**: 8 systems across 4 clusters with live GitHub stats and cluster filters.
+  Decision & Action → Deployment & Ops), trust bar, skills bento, featured systems and five open learning platforms.
+- **Work**: selected engineering systems, five learning platforms, live GitHub stats and solution-cluster filters.
 - **About**: career timeline, education, certifications, references.
 - **Contact**: qualifying form (project type + budget) + direct lines. Founder email first.
 
