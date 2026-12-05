@@ -90,7 +90,7 @@ const personJsonLd = {
   sameAs: [
     "https://github.com/collins-muchiri",
     "https://www.linkedin.com/in/muchiri-collins-nk-ke/",
-    "https://twitter.com/blurred_cmk",
+    "https://x.com/blurred_cmk",
   ],
   address: {
     "@type": "PostalAddress",
