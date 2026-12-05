@@ -45,7 +45,7 @@ interface GithubData {
   /** repo slug → live stats; only repos that responded with live=true are useful */
   repoStats: Record<string, GithubRepoStat>;
   release: GithubRelease | null;
-  /** Every public, non-fork repo under bucky-ops (sorted by recent push). */
+  /** Every public, non-fork repo under collins-muchiri (sorted by recent push). */
   publicRepos: GithubPublicRepo[];
   /** True until the first repos fetch settles - drives chip shimmer skeletons. */
   loading: boolean;
@@ -113,7 +113,7 @@ export function GithubDataProvider({ children }: { children: ReactNode }) {
             forks: typeof r.forks === "number" ? r.forks : 0,
             language: typeof r.language === "string" ? r.language : null,
             pushedAt: typeof r.pushedAt === "string" ? r.pushedAt : null,
-            url: `https://github.com/bucky-ops/${r.repo}`,
+            url: `https://github.com/collins-muchiri/${r.repo}`,
             live: Boolean(r.live),
           };
         }
@@ -140,7 +140,7 @@ export function GithubDataProvider({ children }: { children: ReactNode }) {
           tag: latest.tag ?? "",
           title: latest.title ?? latest.tag ?? "",
           publishedAt: latest.publishedAt ?? null,
-          url: latest.url || "https://github.com/bucky-ops/kamama-portfolio/releases",
+          url: latest.url || "https://github.com/collins-muchiri/kamama-portfolio/releases",
           prerelease: Boolean(latest.prerelease),
         });
       } catch {
