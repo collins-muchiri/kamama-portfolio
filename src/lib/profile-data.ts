@@ -6,7 +6,7 @@
  */
 
 /** Official CV PDF served from /public/resume (hero "Download Resume" target). */
-export const resumePdf = "/resume/Kamama_Curriculum_Vitae_2025.pdf";
+export const resumePdf = "/resume/Collins_Kamama_Master_Resume_2026_Updated.pdf";
 
 export const profile = {
   name: "Muchiri Collins Kamama",
@@ -15,7 +15,7 @@ export const profile = {
   role: "Solution Architect · Full Stack Developer · Data Scientist",
   headline: "I build production-grade systems that operate, not just demo",
   subhead:
-    "Bridging technical innovation and development impact - 5+ years architecting data-intensive platforms for the UN system, NGOs, government, and enterprise across East Africa.",
+    "I build practical data products, digital tools and open learning systems for public service, humanitarian operations and development programmes across East Africa.",
   location: "Nairobi, Kenya (UTC+3)",
   phone: "+254 700 845 084",
   emails: {
@@ -24,12 +24,12 @@ export const profile = {
     secure: "911recaro@protonmail.com",
   },
   socials: {
-    github: "https://github.com/bucky-ops",
-    githubHandle: "bucky-ops",
-    twitter: "https://twitter.com/blurred_cmk",
+    github: "https://github.com/collins-muchiri",
+    githubHandle: "collins-muchiri",
+    twitter: "https://x.com/blurred_cmk",
     twitterHandle: "@blurred_cmk",
-    linkedin: "https://www.linkedin.com/in/collins-kamama",
-    linkedinHandle: "in/collins-kamama",
+    linkedin: "https://www.linkedin.com/in/muchiri-collins-nk-ke/",
+    linkedinHandle: "in/muchiri-collins-nk-ke",
   },
   stats: [
     { value: "5+", label: "Years Experience" },
@@ -129,7 +129,7 @@ export const projectFilters: ("All" | ProjectCluster)[] = [
 ];
 
 export interface Project {
-  repo: string; // GitHub repo slug under bucky-ops ("" = client deployment)
+  repo: string; // GitHub repo slug under collins-muchiri ("" = private/client work)
   title: string;
   cluster: ProjectCluster;
   problem: string;
@@ -194,7 +194,7 @@ export const projects: Project[] = [
     },
   },
   {
-    repo: "Global-Climate-Food-Security-Intelligence-Platform-GCF-SIP-",
+    repo: "gcf-food-security-intelligence",
     title: "Global Climate & Food Security Intelligence Platform",
     cluster: "Climate & Civic",
     problem:
@@ -215,7 +215,7 @@ export const projects: Project[] = [
     },
   },
   {
-    repo: "Kenya-Childhood-Malnutrition-Risk-Prediction-System",
+    repo: "kenya-malnutrition-risk-prediction",
     title: "Kenya Childhood Malnutrition Risk Prediction",
     cluster: "Climate & Civic",
     problem:
@@ -236,7 +236,7 @@ export const projects: Project[] = [
     },
   },
   {
-    repo: "Auto-JIPS",
+    repo: "auto-jips",
     title: "Auto-JIPS - Job Intelligence & Profiling",
     cluster: "AI & Analytics",
     problem:
@@ -318,6 +318,70 @@ export const projects: Project[] = [
         { label: "Serving & Ops", items: ["React audit console", "Flask reporting API"] },
       ],
     },
+  },
+];
+
+export interface LearningPlatform {
+  title: string;
+  scope: string;
+  description: string;
+  focus: string[];
+  websiteUrl: string;
+  repositoryUrl: string;
+  notesUrl: string;
+}
+
+/** Public learning products maintained alongside the consulting portfolio. */
+export const learningPlatforms: LearningPlatform[] = [
+  {
+    title: "Kamama Data Analysis Academy",
+    scope: "24 weeks · Python + R · 24 units",
+    description:
+      "A paired-language, project-led curriculum covering analytical thinking, SQL, data quality, statistics, visualisation, machine learning, geospatial analysis, causal reasoning and reproducible research.",
+    focus: ["Python", "R", "SQL", "Statistics", "Geospatial", "Reproducible research"],
+    websiteUrl: "https://collins-muchiri.github.io/kamama-data-analysis-academy/",
+    repositoryUrl: "https://github.com/collins-muchiri/kamama-data-analysis-academy",
+    notesUrl: "https://github.com/collins-muchiri/kamama-data-analysis-academy/blob/main/curriculum/DECISION_FIRST_NOTES.md",
+  },
+  {
+    title: "AI and ML Course Complete",
+    scope: "27 units · 4 progressive levels",
+    description:
+      "A Python-first pathway from programming and classical machine learning through deep learning, NLP, transformers, model operations, LLM engineering and research reproduction.",
+    focus: ["Python", "Machine learning", "Deep learning", "MLOps", "LLM engineering"],
+    websiteUrl: "https://collins-muchiri.github.io/ai-ml-course-complete/",
+    repositoryUrl: "https://github.com/collins-muchiri/ai-ml-course-complete",
+    notesUrl: "https://github.com/collins-muchiri/ai-ml-course-complete/blob/main/DECISION_FIRST_NOTES.md",
+  },
+  {
+    title: "Kamama 2026 R Data Science Course",
+    scope: "41 modules · 9 stages",
+    description:
+      "A structured R curriculum covering programming, data acquisition, wrangling, ggplot2, statistical inference, regression, experimental design, causal analysis, machine learning, automation and reporting.",
+    focus: ["R", "Tidyverse", "ggplot2", "Statistics", "Tidymodels", "Quarto"],
+    websiteUrl: "https://collins-muchiri.github.io/Kamama_2026_R_Data_Science_Course/",
+    repositoryUrl: "https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course",
+    notesUrl: "https://github.com/collins-muchiri/Kamama_2026_R_Data_Science_Course/blob/main/docs/DECISION_FIRST_NOTES.md",
+  },
+  {
+    title: "Power Platform Academy",
+    scope: "14 modules · Power Apps + Power Automate",
+    description:
+      "A practical curriculum for modelling business data, designing canvas apps, automating workflows, handling approvals and failures, integrating services, and governing releases and access.",
+    focus: ["Power Apps", "Power Fx", "Power Automate", "Dataverse", "ALM", "Governance"],
+    websiteUrl: "https://collins-muchiri.github.io/power-platform-academy/",
+    repositoryUrl: "https://github.com/collins-muchiri/power-platform-academy",
+    notesUrl: "https://github.com/collins-muchiri/power-platform-academy/blob/main/docs/DECISION_FIRST_NOTES.md",
+  },
+  {
+    title: "Humanitarian MEAL Boot Camp",
+    scope: "15 modules · 60 lessons · 20-day intensive",
+    description:
+      "Two connected learning tracks: a Project TUMAINI humanitarian response simulation and a 24-chapter MEAL Mastery pathway. Learners build indicators, data-collection tools, DQA workflows, analysis, accountability and evaluation evidence using clearly labelled synthetic data.",
+    focus: ["MEAL", "KoboToolbox", "DQA", "AAP", "Evaluation", "Adaptive learning"],
+    websiteUrl: "https://collins-muchiri.github.io/humanitarian-meal-bootcamp/",
+    repositoryUrl: "https://github.com/collins-muchiri/humanitarian-meal-bootcamp",
+    notesUrl: "https://collins-muchiri.github.io/humanitarian-meal-bootcamp/decision-first-notes.html",
   },
 ];
 
