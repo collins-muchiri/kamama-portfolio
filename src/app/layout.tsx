@@ -88,8 +88,8 @@ const personJsonLd = {
   telephone: "+254 700 845 084",
   url: SITE_URL,
   sameAs: [
-    "https://github.com/bucky-ops",
-    "https://www.linkedin.com/in/collins-kamama",
+    "https://github.com/collins-muchiri",
+    "https://www.linkedin.com/in/muchiri-collins-nk-ke/",
     "https://twitter.com/blurred_cmk",
   ],
   address: {
@@ -104,6 +104,9 @@ const personJsonLd = {
     "PostgreSQL HA",
     "Cloud & DevOps",
     "M&E Dashboards",
+    "Humanitarian Monitoring, Evaluation, Accountability and Learning",
+    "Curriculum design and technical learning systems",
+    "Data quality and field data collection",
   ],
 };
 
