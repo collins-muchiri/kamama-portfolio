@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 export const revalidate = 300;
 
-export const GITHUB_REPO = "bucky-ops/kamama-portfolio";
+export const GITHUB_REPO = "collins-muchiri/kamama-portfolio";
 
 /**
  * Release log - the public answer to "is every update logged and tagged?".
