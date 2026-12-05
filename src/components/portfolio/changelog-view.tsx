@@ -22,16 +22,16 @@ const FALLBACK_RELEASES: ReleaseEntry[] = [
     tag: "v1.0.1",
     title: "v1.0.1 - Vercel git integration",
     publishedAt: "2026-09-16T00:00:00Z",
-    url: "https://github.com/bucky-ops/kamama-portfolio/releases/tag/v1.0.1",
+    url: "https://github.com/collins-muchiri/kamama-portfolio/releases/tag/v1.0.1",
     prerelease: false,
     excerpt:
-      "Vercel project pinned to the nextjs framework and connected to bucky-ops/kamama-portfolio - every push to main now auto-deploys to production.",
+      "Vercel project pinned to the nextjs framework and connected to collins-muchiri/kamama-portfolio - every push to main now auto-deploys to production.",
   },
   {
     tag: "v1.0.0",
     title: "v1.0.0 - Kamama Portfolio Launch",
     publishedAt: "2026-09-16T00:00:00Z",
-    url: "https://github.com/bucky-ops/kamama-portfolio/releases/tag/v1.0.0",
+    url: "https://github.com/collins-muchiri/kamama-portfolio/releases/tag/v1.0.0",
     prerelease: false,
     excerpt:
       "Single-page portfolio with four tabbed views (Home, Work, About, Contact), 8 systems across 4 solution clusters, lead-qualifying contact form, live GitHub star data, and release automation via scripts/release.sh.",
