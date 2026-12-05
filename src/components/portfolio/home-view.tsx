@@ -24,6 +24,7 @@ import {
   philosophy,
   profile,
   projects,
+  resumePdf,
   skillCards,
   testimonials,
   trustLogos,
@@ -32,6 +33,7 @@ import {
 import { AnimatedStat } from "./animated-stat";
 import { ProjectCard } from "./project-card";
 import { ProjectDialog } from "./project-dialog";
+import { LearningPlatformsSection } from "./learning-platforms-section";
 import { Reveal } from "./reveal";
 import { InitialsAvatar, SectionHeading, TagChip, type TabId } from "./shared";
 
@@ -105,7 +107,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
                 className="min-h-11 rounded-full border-border bg-transparent hover:border-primary/40 hover:bg-secondary/50"
               >
                 <a
-                  href="/resume/Kamama_Curriculum_Vitae_2025.pdf"
+                  href={resumePdf}
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -375,6 +377,8 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
           </Button>
         </div>
       </section>
+
+      <LearningPlatformsSection />
 
       {/* ── Testimonials strip ────────────────────────────────────────── */}
       <section aria-label="What partners say" className="space-y-4">
