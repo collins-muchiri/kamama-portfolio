@@ -203,7 +203,7 @@ export function Header({ active, onNavigate, onOpenPalette }: HeaderProps) {
             href={profile.socials.github}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="GitHub - bucky-ops"
+            aria-label="GitHub - collins-muchiri"
             className="hidden size-9 place-items-center rounded-full border border-border bg-card transition-colors hover:bg-secondary sm:grid"
           >
             <Github className="size-4" aria-hidden="true" />
