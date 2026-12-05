@@ -26,7 +26,7 @@ import { ClusterBadge, RepoChipsSkeleton, RepoMetaChip, StarsChip, TagChip } fro
 import { CaseStudyPrint } from "./case-study-print";
 import { ShareButton } from "./share-button";
 
-const GITHUB_BASE = "https://github.com/bucky-ops";
+const GITHUB_BASE = "https://github.com/collins-muchiri";
 
 interface ProjectDialogProps {
   project: Project | null;
