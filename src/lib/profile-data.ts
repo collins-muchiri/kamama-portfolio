@@ -2,7 +2,7 @@
  * Kamama Portfolio - Single source of truth for all profile content.
  * Built from: Collins Kamama Master Resume (2026) + Kamama Portfolio Complete Wireframe
  * + Kamama Curriculum Vitae 2025 v2.1 (UNON, Telecom Tier 3 DB, county and campus roles).
- * Founder email muchiri.collin@aol.com is REQUIRED in the contact section per client brief.
+ * Public contact email is kamamamuchiri@yahoo.com.
  */
 
 /** Official CV PDF served from /public/resume (hero "Download Resume" target). */
@@ -52,23 +52,23 @@ export const nav = [
 export const philosophy = [
   {
     step: "01",
-    title: "Trust & Ingestion",
-    text: "Verified, compliant data pipelines - GDPR-aligned, donor-reportable from day one.",
+    title: "Data Ingestion",
+    text: "Structured ingestion, source tracking and repeatable preparation for analysis.",
   },
   {
     step: "02",
-    title: "Intelligence Layer",
-    text: "NLP, RAG and predictive models (LangChain, Llama 3.1, scikit-learn) tuned for accuracy.",
+    title: "Quality & Modelling",
+    text: "Validation, provenance, analytical features and explainable modelling with documented limitations.",
   },
   {
     step: "03",
-    title: "Decision & Action",
-    text: "Dashboards and APIs that turn data into auditable, evidence-based decisions.",
+    title: "Analytics & Reporting",
+    text: "Datasets and reporting views that help teams interpret operational and programme information.",
   },
   {
     step: "04",
-    title: "Deployment & Ops",
-    text: "HA PostgreSQL, AWS, Docker, CI/CD - systems that keep running after the demo.",
+    title: "Delivery & Operations",
+    text: "Version control, automated checks, documentation and practical cloud foundations.",
   },
 ];
 
