@@ -72,15 +72,13 @@ function buildVCard(): string {
     "VERSION:3.0",
     `N:Kamama;Muchiri Collins;;;`,
     `FN:${profile.name}`,
-    `ORG:Kamama Consulting Solutions`,
+    `ORG:Independent Data & Systems Portfolio`,
     `TITLE:${profile.role}`,
     `EMAIL;TYPE=WORK,INTERNET,PRIMARY:${profile.emails.founder}`,
-    `EMAIL;TYPE=HOME,INTERNET:${profile.emails.personal}`,
-    `EMAIL;TYPE=HOME,INTERNET:${profile.emails.secure}`,
     `TEL;TYPE=CELL:${profile.phone.replace(/\s/g, "")}`,
     `URL:https://kamama-portfolio.vercel.app`,
     `ADR;TYPE=WORK:;;Nairobi;;;Kenya;`,
-    `NOTE:Production-grade blockchain, AI & data platforms. Open for remote ICA contracts.`,
+    `NOTE:Data engineering, analytics engineering and cloud data platform opportunities. Available immediately.`,
     "END:VCARD",
   ];
   return lines.join("\r\n");
@@ -298,8 +296,7 @@ export function ContactView() {
               Start a conversation
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Tell me about the system you need - I reply with architecture, not
-              a sales pitch.
+              I am available immediately for data engineering, analytics engineering, database and data quality opportunities.
             </p>
 
             {topic ? (
@@ -583,32 +580,6 @@ export function ContactView() {
                 <CopyButton value={profile.emails.founder} />
               </div>
 
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex min-w-0 items-center gap-2.5">
-                  <Mail className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-                  <a
-                    href={`mailto:${profile.emails.personal}`}
-                    className="truncate text-sm text-foreground underline-offset-4 hover:text-primary hover:underline"
-                  >
-                    {profile.emails.personal}
-                  </a>
-                </div>
-                <CopyButton value={profile.emails.personal} />
-              </div>
-
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex min-w-0 items-center gap-2.5">
-                  <Shield className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-                  <a
-                    href={`mailto:${profile.emails.secure}`}
-                    className="truncate text-sm text-foreground underline-offset-4 hover:text-primary hover:underline"
-                  >
-                    {profile.emails.secure}
-                  </a>
-                </div>
-                <CopyButton value={profile.emails.secure} />
-              </div>
-
               <Separator className="bg-border" />
 
               <div className="flex items-center gap-2.5">
@@ -626,7 +597,7 @@ export function ContactView() {
                 <div>
                   <p className="text-sm text-foreground">{profile.location}</p>
                   <p className="text-xs text-muted-foreground">
-                    Remote ICA contracts globally · Hybrid · 1-4× travel/yr
+                    Open to Kenya-based roles and remote roles that hire in Kenya; relocation subject to work authorisation.
                   </p>
                 </div>
               </div>
