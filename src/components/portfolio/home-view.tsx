@@ -117,7 +117,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
               </Button>
               <p className="flex min-h-11 items-center gap-1.5 pl-1 text-xs text-muted-foreground">
                 <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
-                Nairobi • Remote / Hybrid • Kenyan eligible for ICA globally
+                Nairobi, Kenya · Available immediately · Remote / Hybrid roles that hire in Kenya
               </p>
             </div>
 
@@ -323,7 +323,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
         <SectionHeading
           kicker="Selected work"
           title="Featured Systems"
-          subtitle="Flagship builds - every one ships with architecture, a metric, and source."
+          subtitle="Selected portfolio work with public source code, implementation notes and clearly stated project scope."
         />
         <div className="grid gap-4 md:grid-cols-3">
           {featured.map((project, i) => (
