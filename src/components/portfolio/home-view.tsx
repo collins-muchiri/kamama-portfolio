@@ -78,7 +78,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
           <CardContent className="flex h-full flex-col gap-6 p-6 md:p-8">
             <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
               <MapPin className="size-3.5 text-primary" aria-hidden="true" />
-              Solution Architect • Nairobi, Kenya • UTC+3
+              Data Engineer · Nairobi, Kenya · UTC+3
             </p>
 
             <div className="space-y-4">
@@ -229,7 +229,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
         >
           <div className="flex flex-wrap items-center gap-3">
             <span className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
-              Trusted across
+              Experience across
             </span>
             {trustLogos.map((org, i) => {
               const Icon = trustIcons[i % trustIcons.length];
@@ -250,9 +250,9 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
       {/* ── Skills bento ───────────────────────────────────────────── */}
       <section aria-label="Skills" className="space-y-4">
         <SectionHeading
-          kicker="Capabilities"
-          title="What I bring"
-          subtitle="Four pillars, each backed by a production metric - not a bullet point."
+          kicker="Core capabilities"
+          title="What I build"
+          subtitle="Practical data engineering, database, data quality and delivery skills, backed by work samples."
         />
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
           {skillCards.map((skill, i) => {
@@ -303,37 +303,6 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
                       <p className="mt-0.5 text-xs text-muted-foreground">
                         {skill.metricNote}
                       </p>
-                    </div>
-                    {/* Depth meter - fills with a cartoon spring (300/15/0.8)
-                        and carries a liquid wave sheen while it rises. */}
-                    <div
-                      role="img"
-                      aria-label={`${skill.title} depth: ${skill.depth} out of 100`}
-                    >
-                      <div className="h-1 w-full overflow-hidden rounded-full bg-secondary">
-                        <motion.div
-                          className="relative h-full overflow-hidden rounded-full bg-gradient-to-r from-[#7a5c14] via-primary to-[#F9B872]"
-                          initial={{ width: 0 }}
-                          whileInView={{ width: `${skill.depth}%` }}
-                          viewport={{ once: true, margin: "0px 0px -32px 0px" }}
-                          transition={{
-                            type: "spring",
-                            stiffness: 300,
-                            damping: 15,
-                            mass: 0.8,
-                            delay: 0.15 + i * 0.07,
-                          }}
-                        >
-                          <span
-                            aria-hidden="true"
-                            className="liquid-wave absolute inset-y-0 left-0 w-1/2"
-                          />
-                        </motion.div>
-                      </div>
-                      <div className="mt-1 flex items-center justify-between font-mono text-[10px] text-muted-foreground">
-                        <span>depth</span>
-                        <span className="text-primary/80">{skill.depth}/100</span>
-                      </div>
                     </div>
                     <div className="mt-auto flex flex-wrap gap-1.5 pt-1">
                       {skill.tags.map((tag) => (
