@@ -18,7 +18,6 @@ import {
   MapPin,
   Phone,
   Send,
-  Shield,
   Sparkles,
   Twitter,
   X,
@@ -72,15 +71,13 @@ function buildVCard(): string {
     "VERSION:3.0",
     `N:Kamama;Muchiri Collins;;;`,
     `FN:${profile.name}`,
-    `ORG:Kamama Consulting Solutions`,
+    `ORG:Independent Data & Systems Portfolio`,
     `TITLE:${profile.role}`,
     `EMAIL;TYPE=WORK,INTERNET,PRIMARY:${profile.emails.founder}`,
-    `EMAIL;TYPE=HOME,INTERNET:${profile.emails.personal}`,
-    `EMAIL;TYPE=HOME,INTERNET:${profile.emails.secure}`,
     `TEL;TYPE=CELL:${profile.phone.replace(/\s/g, "")}`,
     `URL:https://kamama-portfolio.vercel.app`,
     `ADR;TYPE=WORK:;;Nairobi;;;Kenya;`,
-    `NOTE:Production-grade blockchain, AI & data platforms. Open for remote ICA contracts.`,
+    `NOTE:Data engineering, analytics engineering and cloud data platform opportunities. Available immediately.`,
     "END:VCARD",
   ];
   return lines.join("\r\n");
@@ -168,15 +165,13 @@ function CopyButton({ value }: { value: string }) {
 
 /** Cluster → contact-form "project type" mapping for the prefill funnel. */
 const CLUSTER_TO_TYPE: Record<string, string> = {
-  "Enterprise Blockchain": "Blockchain",
-  "AI & Analytics": "AI / RAG",
-  "Climate & Civic": "M&E Dashboard",
-  "Infrastructure": "Enterprise System",
-  "Web & Creative": "Consulting",
+  "AI & Analytics": "Analytics / Reporting",
+  "Climate & Civic": "Analytics / Reporting",
+  "Infrastructure": "Cloud Data Platforms",
 };
 
 function projectTypeForCluster(cluster?: string): string {
-  return (cluster && CLUSTER_TO_TYPE[cluster]) || "Enterprise System";
+  return (cluster && CLUSTER_TO_TYPE[cluster]) || "Data Engineering";
 }
 
 function prefillMessage(title: string): string {
@@ -295,11 +290,10 @@ export function ContactView() {
         <Card className="rounded-2xl border-border bg-card">
           <CardContent className="p-6 md:p-8">
             <h2 className="text-xl font-bold tracking-tight text-foreground md:text-2xl">
-              Start a conversation
+              Discuss a role or project
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Tell me about the system you need - I reply with architecture, not
-              a sales pitch.
+              I am available immediately for Data Engineer, Analytics Engineer, Data Integration and Cloud Data Platform opportunities.
             </p>
 
             {topic ? (
@@ -419,7 +413,7 @@ export function ContactView() {
                       name="projectType"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Project Type *</FormLabel>
+                          <FormLabel>Role / Opportunity Type *</FormLabel>
                           <Select
                             value={field.value}
                             onValueChange={field.onChange}
@@ -448,7 +442,7 @@ export function ContactView() {
                     name="budgetRange"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Budget Range</FormLabel>
+                        <FormLabel>Project Budget (optional)</FormLabel>
                         <Select
                           value={field.value}
                           onValueChange={field.onChange}
@@ -479,7 +473,7 @@ export function ContactView() {
                         <FormLabel>Message *</FormLabel>
                         <FormControl>
                           <Textarea
-                            placeholder="What are you building, who is it for, and what does success look like?"
+                            placeholder="Tell me about the role, contract or data challenge, expected outcomes and timeline."
                             rows={5}
                             {...field}
                           />
@@ -566,7 +560,7 @@ export function ContactView() {
                 Direct lines
               </h2>
 
-              {/* Founder email FIRST - client requirement */}
+              {/* Primary public email */}
               <div className="flex items-center justify-between gap-2 rounded-xl border border-primary/40 bg-primary/10 p-3">
                 <div className="flex min-w-0 items-center gap-2.5">
                   <Mail className="size-4 shrink-0 text-primary" aria-hidden="true" />
@@ -577,36 +571,10 @@ export function ContactView() {
                     {profile.emails.founder}
                   </a>
                   <span className="hidden shrink-0 rounded-full bg-primary px-2 py-0.5 font-mono text-[10px] font-bold text-primary-foreground sm:inline">
-                    Founder
+                    Primary
                   </span>
                 </div>
                 <CopyButton value={profile.emails.founder} />
-              </div>
-
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex min-w-0 items-center gap-2.5">
-                  <Mail className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-                  <a
-                    href={`mailto:${profile.emails.personal}`}
-                    className="truncate text-sm text-foreground underline-offset-4 hover:text-primary hover:underline"
-                  >
-                    {profile.emails.personal}
-                  </a>
-                </div>
-                <CopyButton value={profile.emails.personal} />
-              </div>
-
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex min-w-0 items-center gap-2.5">
-                  <Shield className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-                  <a
-                    href={`mailto:${profile.emails.secure}`}
-                    className="truncate text-sm text-foreground underline-offset-4 hover:text-primary hover:underline"
-                  >
-                    {profile.emails.secure}
-                  </a>
-                </div>
-                <CopyButton value={profile.emails.secure} />
               </div>
 
               <Separator className="bg-border" />
@@ -626,7 +594,7 @@ export function ContactView() {
                 <div>
                   <p className="text-sm text-foreground">{profile.location}</p>
                   <p className="text-xs text-muted-foreground">
-                    Remote ICA contracts globally · Hybrid · 1-4× travel/yr
+                    Open to Kenya-based roles and remote roles that hire in Kenya; relocation subject to work authorisation.
                   </p>
                 </div>
               </div>

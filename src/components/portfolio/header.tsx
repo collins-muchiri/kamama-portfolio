@@ -185,7 +185,7 @@ export function Header({ active, onNavigate, onOpenPalette }: HeaderProps) {
             />
           </button>
           <span className="hidden whitespace-nowrap rounded-full border border-border px-2.5 py-1 font-mono text-[10px] tracking-[0.14em] text-muted-foreground xl:inline">
-            SYSTEMS • BLOCKCHAIN • AI
+            DATA ENGINEERING • CLOUD • ANALYTICS
           </span>
         </div>
 
