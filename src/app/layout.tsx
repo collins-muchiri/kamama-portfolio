@@ -52,13 +52,13 @@ export const metadata: Metadata = {
         url: OG_IMAGE,
         width: 1344,
         height: 768,
-        alt: "KAMAMA - Production-grade systems portfolio banner",
+        alt: "Kamama data engineering and analytics portfolio banner",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Collins Kamama - Production-Grade Systems",
+    title: "Muchiri Collins Kamama | Data Engineering Portfolio",
     description:
       "Data Engineer · Cloud Data Platforms · Analytics Engineering - Nairobi, Kenya; available immediately for eligible remote and hybrid roles.",
     images: [OG_IMAGE],
@@ -86,7 +86,7 @@ const personJsonLd = {
   name: "Muchiri Collins Kamama",
   alternateName: "Collins Kamama",
   jobTitle: "Data Engineer · Cloud Data Platforms · Analytics Engineering",
-  email: "mailto:muchiri.collin@aol.com",
+  email: "mailto:kamamamuchiri@yahoo.com",
   telephone: "+254 700 845 084",
   url: SITE_URL,
   sameAs: [
