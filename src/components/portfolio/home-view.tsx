@@ -98,7 +98,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
                 onClick={() => onNavigate("projects")}
                 className="min-h-11 rounded-full bg-primary px-6 font-semibold text-primary-foreground hover:bg-primary/90"
               >
-                View Systems
+                Explore Data Projects
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Button>
               <Button
