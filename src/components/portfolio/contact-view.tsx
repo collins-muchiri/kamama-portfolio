@@ -563,7 +563,7 @@ export function ContactView() {
                 Direct lines
               </h2>
 
-              {/* Founder email FIRST - client requirement */}
+              {/* Primary public email */}
               <div className="flex items-center justify-between gap-2 rounded-xl border border-primary/40 bg-primary/10 p-3">
                 <div className="flex min-w-0 items-center gap-2.5">
                   <Mail className="size-4 shrink-0 text-primary" aria-hidden="true" />
