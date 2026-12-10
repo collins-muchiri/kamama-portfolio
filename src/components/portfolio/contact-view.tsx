@@ -165,15 +165,13 @@ function CopyButton({ value }: { value: string }) {
 
 /** Cluster → contact-form "project type" mapping for the prefill funnel. */
 const CLUSTER_TO_TYPE: Record<string, string> = {
-  "Enterprise Blockchain": "Blockchain",
-  "AI & Analytics": "AI / RAG",
-  "Climate & Civic": "M&E Dashboard",
-  "Infrastructure": "Enterprise System",
-  "Web & Creative": "Consulting",
+  "AI & Analytics": "Analytics / Reporting",
+  "Climate & Civic": "Analytics / Reporting",
+  "Infrastructure": "Cloud Data Platforms",
 };
 
 function projectTypeForCluster(cluster?: string): string {
-  return (cluster && CLUSTER_TO_TYPE[cluster]) || "Enterprise System";
+  return (cluster && CLUSTER_TO_TYPE[cluster]) || "Data Engineering";
 }
 
 function prefillMessage(title: string): string {
@@ -292,10 +290,10 @@ export function ContactView() {
         <Card className="rounded-2xl border-border bg-card">
           <CardContent className="p-6 md:p-8">
             <h2 className="text-xl font-bold tracking-tight text-foreground md:text-2xl">
-              Start a conversation
+              Discuss a role or project
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              I am available immediately for data engineering, analytics engineering, database and data quality opportunities.
+              I am available immediately for Data Engineer, Analytics Engineer, Data Integration and Cloud Data Platform opportunities.
             </p>
 
             {topic ? (
@@ -415,7 +413,7 @@ export function ContactView() {
                       name="projectType"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Project Type *</FormLabel>
+                          <FormLabel>Role / Opportunity Type *</FormLabel>
                           <Select
                             value={field.value}
                             onValueChange={field.onChange}
@@ -444,7 +442,7 @@ export function ContactView() {
                     name="budgetRange"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Budget Range</FormLabel>
+                        <FormLabel>Project Budget (optional)</FormLabel>
                         <Select
                           value={field.value}
                           onValueChange={field.onChange}
@@ -475,7 +473,7 @@ export function ContactView() {
                         <FormLabel>Message *</FormLabel>
                         <FormControl>
                           <Textarea
-                            placeholder="What are you building, who is it for, and what does success look like?"
+                            placeholder="Tell me about the role, contract or data challenge, expected outcomes and timeline."
                             rows={5}
                             {...field}
                           />
