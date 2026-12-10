@@ -1,12 +1,12 @@
-# Kamama Portfolio: Production-Grade Systems
+# Kamama Portfolio: Data Engineering & Analytics Systems
 
-*A portfolio of data products, digital systems and open learning platforms for public service, humanitarian operations and enterprise; Next.js 16.*
+*A portfolio of data engineering, analytics systems and practical digital products for public service, humanitarian operations and business; Next.js 16.*
 
 ![category](https://img.shields.io/badge/category-web-platform-EC4899?style=flat-square) ![language](https://img.shields.io/badge/language-TypeScript-2563EB?style=flat-square) ![maintenance](https://img.shields.io/badge/maintenance-active-16A34A?style=flat-square) ![repo](https://img.shields.io/badge/repo-kamama--portfolio-111827?style=flat-square)
 
 ---
 
-> **Collins (Muchiri) Kamama** · Solution Architect · Full Stack Developer · Data Scientist
+> **Muchiri Collins Kamama** · Data Engineer · Cloud Data Platforms · Analytics Engineering
 > Nairobi, Kenya (UTC+3): available for remote ICA contracts globally.
 
 Portfolio for **Kamama Consulting Solutions**: applied data science, digital products,
@@ -16,7 +16,7 @@ NGOs, government and enterprise across East Africa.
 **Contact:** [muchiri.collin@aol.com](mailto:muchiri.collin@aol.com) (Founder) ·
 [kamamamuchiri@yahoo.com](mailto:kamamamuchiri@yahoo.com) · +254 700 845 084
 
-## Stack
+## Technical stack
 
 | Layer | Choice |
 |---|---|
