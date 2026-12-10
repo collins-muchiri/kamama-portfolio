@@ -18,7 +18,6 @@ import {
   MapPin,
   Phone,
   Send,
-  Shield,
   Sparkles,
   Twitter,
   X,
@@ -574,7 +573,7 @@ export function ContactView() {
                     {profile.emails.founder}
                   </a>
                   <span className="hidden shrink-0 rounded-full bg-primary px-2 py-0.5 font-mono text-[10px] font-bold text-primary-foreground sm:inline">
-                    Founder
+                    Primary
                   </span>
                 </div>
                 <CopyButton value={profile.emails.founder} />
