@@ -115,14 +115,12 @@ export const skillCards = [
 ];
 
 export type ProjectCluster =
-  | "Enterprise Blockchain"
   | "AI & Analytics"
   | "Climate & Civic"
   | "Infrastructure";
 
 export const projectFilters: ("All" | ProjectCluster)[] = [
   "All",
-  "Enterprise Blockchain",
   "AI & Analytics",
   "Climate & Civic",
   "Infrastructure",
