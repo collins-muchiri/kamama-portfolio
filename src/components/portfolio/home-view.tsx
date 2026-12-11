@@ -37,7 +37,7 @@ import { LearningPlatformsSection } from "./learning-platforms-section";
 import { Reveal } from "./reveal";
 import { InitialsAvatar, SectionHeading, TagChip, type TabId } from "./shared";
 
-const HEADLINE_HIGHLIGHT = "operate, not just demo";
+const HEADLINE_HIGHLIGHT = "trusted data systems";
 
 /** Cartoon bounce curve - elastic overshoot (see the cartoon system spec). */
 const EASE_CARTOON = [0.68, -0.55, 0.27, 1.55] as const;
@@ -78,7 +78,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
           <CardContent className="flex h-full flex-col gap-6 p-6 md:p-8">
             <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
               <MapPin className="size-3.5 text-primary" aria-hidden="true" />
-              Data Engineer · Nairobi, Kenya · UTC+3
+              AI & Data Systems Engineer · Nairobi, Kenya · UTC+3
             </p>
 
             <div className="space-y-4">
@@ -98,7 +98,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
                 onClick={() => onNavigate("projects")}
                 className="min-h-11 rounded-full bg-primary px-6 font-semibold text-primary-foreground hover:bg-primary/90"
               >
-                Explore Data Projects
+                Explore Engineering Work
                 <ArrowRight className="size-4" aria-hidden="true" />
               </Button>
               <Button
