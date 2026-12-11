@@ -12,10 +12,10 @@ export const profile = {
   name: "Muchiri Collins Kamama",
   shortName: "Collins Kamama",
   logo: "KAMAMA",
-  role: "Data Engineer · Cloud Data Platforms · Analytics Engineering",
-  headline: "I engineer trusted data workflows and platforms",
+  role: "AI & Data Systems Engineer",
+  headline: "I build trusted data systems for real decisions",
   subhead:
-    "I use Python, SQL and practical cloud data services to build reliable pipelines, well-managed databases and analytics products that turn operational and programme data into trusted decisions.",
+    "I build Python and SQL data workflows, PostgreSQL-backed systems, programme reporting tools and applied AI prototypes. My work focuses on data quality, traceability and practical decision support across public-sector, humanitarian and business contexts.",
   location: "Nairobi, Kenya (UTC+3)",
   phone: "+254 700 845 084",
   emails: {
@@ -32,10 +32,10 @@ export const profile = {
     linkedinHandle: "in/muchiri-collins-nk-ke",
   },
   stats: [
-    { value: "5+", label: "Years in technology, data & operations" },
-    { value: "2,000+", label: "Sensitive records relocated at UNON" },
-    { value: "520+", label: "Public records migrated at county level" },
-    { value: "550+", label: "Records processed with Python automation" },
+    { value: "14", label: "Survey data-quality rules" },
+    { value: "5", label: "XLSForm checks" },
+    { value: "2,000+", label: "Records coordinated at UNON" },
+    { value: "10+", label: "Departments supported" },
   ],
   workAuth:
     "Nairobi-based Kenyan national. Available for Kenya-based roles and international remote opportunities where hiring in Kenya is permitted; relocation subject to work-authorisation requirements.",
@@ -73,10 +73,10 @@ export const philosophy = [
 ];
 
 export const trustLogos = [
-  "United Nations experience",
+  "UN programme operations",
   "Government ICT",
-  "NGO / programme data",
-  "Private-sector operations",
+  "M&E / MEAL data",
+  "Business systems",
 ];
 
 export const skillCards = [
@@ -84,33 +84,33 @@ export const skillCards = [
     icon: "code",
     title: "Data Engineering & Analytics",
     depth: 0,
-    metric: "Python-led ingestion, cleaning and transformation",
-    metricNote: "Python · SQL · pandas · GitHub Actions",
-    tags: ["Python", "SQL", "pandas", "NumPy", "scikit-learn", "ETL"],
+    metric: "Python-led ingestion, cleaning and reporting workflows",
+    metricNote: "Python · SQL · pandas · NumPy · REST APIs",
+    tags: ["Python", "SQL", "pandas", "NumPy", "ETL", "API Ingestion"],
   },
   {
     icon: "database",
-    title: "Database Engineering",
+    title: "Database & Information Systems",
     depth: 0,
-    metric: "Relational data design and structured data management",
-    metricNote: "PostgreSQL · MySQL · SQLite · pgvector",
+    metric: "Relational data design and structured information management",
+    metricNote: "PostgreSQL · MySQL · SQLite · Data Modelling",
     tags: ["PostgreSQL", "MySQL", "SQLite", "Data Modelling", "Indexing", "Backups"],
   },
   {
     icon: "brain",
-    title: "Data Quality & Governance",
+    title: "M&E / MEAL Data Quality & Governance",
     depth: 0,
-    metric: "Repeatable validation, provenance and privacy-aware workflows",
-    metricNote: "ODK / KoboToolbox · Schema checks · Reporting",
-    tags: ["Data Quality", "Validation", "Provenance", "Data Governance", "Python"],
+    metric: "Validation, provenance and privacy-aware programme data",
+    metricNote: "ODK / KoboToolbox · XLSForm · DQA · Reporting",
+    tags: ["M&E / MEAL", "Data Quality", "ODK", "KoboToolbox", "XLSForm", "Provenance"],
   },
   {
     icon: "cloud",
-    title: "Cloud & Engineering Delivery",
+    title: "Applied AI & Engineering Delivery",
     depth: 0,
-    metric: "Application delivery, automation and operational support",
-    metricNote: "AWS foundations · Docker · CI/CD · Linux",
-    tags: ["AWS", "Docker", "Git", "GitHub Actions", "Linux", "REST APIs"],
+    metric: "Applied analytics prototypes with tested delivery workflows",
+    metricNote: "scikit-learn · NLP · FastAPI · Docker · GitHub Actions",
+    tags: ["scikit-learn", "NLP", "RAG Prototypes", "FastAPI", "Docker", "GitHub Actions"],
   },
 ];
 
