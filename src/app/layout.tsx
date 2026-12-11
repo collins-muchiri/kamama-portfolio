@@ -19,19 +19,24 @@ const OG_IMAGE = "/og-banner.png";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Muchiri Collins Kamama | Data Engineer & Analytics Engineering",
+  title: "Muchiri Collins Kamama | AI & Data Systems Engineer",
   description:
-    "Portfolio of Muchiri Collins Kamama, a Nairobi-based data and systems professional focused on Python, SQL, PostgreSQL, data quality, analytics engineering and cloud data platforms.",
+    "Portfolio of Muchiri Collins Kamama, a Nairobi-based AI & Data Systems Engineer focused on Python, SQL, PostgreSQL, M&E / MEAL data systems, data quality, governance and applied AI.",
   keywords: [
     "Collins Kamama",
     "Kamama Consulting Solutions",
+    "AI & Data Systems Engineer",
     "Data Engineer",
+    "M&E Data Analyst",
+    "MEAL Data Analyst",
     "Analytics Engineer",
     "Python",
     "SQL",
     "PostgreSQL",
     "Data Quality",
     "Cloud Data Platforms",
+    "Humanitarian Data",
+    "Programme Reporting",
     "Nairobi",
   ],
   authors: [{ name: "Muchiri Collins Kamama" }],
@@ -40,9 +45,9 @@ export const metadata: Metadata = {
     types: { "application/rss+xml": `${SITE_URL}/feed.xml` },
   },
   openGraph: {
-    title: "Muchiri Collins Kamama | Data Engineer",
+    title: "Muchiri Collins Kamama | AI & Data Systems Engineer",
     description:
-      "Python, SQL and PostgreSQL data workflows, data quality and analytics systems for operational and programme data.",
+      "Python, SQL and PostgreSQL systems, M&E / MEAL programme data workflows, data quality and applied AI prototypes.",
     url: SITE_URL,
     siteName: "Kamama Portfolio",
     type: "website",
@@ -58,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muchiri Collins Kamama | Data Engineering Portfolio",
+    title: "Muchiri Collins Kamama | AI & Data Systems Engineering Portfolio",
     description:
-      "Data Engineer · Cloud Data Platforms · Analytics Engineering - Nairobi, Kenya; available immediately for eligible remote and hybrid roles.",
+      "AI & Data Systems Engineer · Data Engineering · M&E / MEAL Data Systems · Applied AI - Nairobi, Kenya; available immediately.",
     images: [OG_IMAGE],
     creator: "@blurred_cmk",
   },
@@ -85,7 +90,7 @@ const personJsonLd = {
   "@type": "Person",
   name: "Muchiri Collins Kamama",
   alternateName: "Collins Kamama",
-  jobTitle: "Data Engineer · Cloud Data Platforms · Analytics Engineering",
+  jobTitle: "AI & Data Systems Engineer",
   email: "mailto:kamamamuchiri@yahoo.com",
   telephone: "+254 700 845 084",
   url: SITE_URL,
