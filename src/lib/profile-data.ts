@@ -6,16 +6,16 @@
  */
 
 /** Official CV PDF served from /public/resume (hero "Download Resume" target). */
-export const resumePdf = "/resume/Collins_Kamama_Master_Resume_2026_Updated.pdf";
+export const resumePdf = "/resume/Collins_Kamama_Public_Resume_2027.pdf";
 
 export const profile = {
   name: "Muchiri Collins Kamama",
   shortName: "Collins Kamama",
   logo: "KAMAMA",
-  role: "AI & Data Systems Engineer",
-  headline: "I build trusted data systems for real decisions",
+  role: "Data Systems & Business Automation Engineer",
+  headline: "I build trusted data systems and automate business operations",
   subhead:
-    "I build Python and SQL data workflows, PostgreSQL-backed systems, programme reporting tools and applied AI prototypes. My work focuses on data quality, traceability and practical decision support across public-sector, humanitarian and business contexts.",
+    "I build Python and SQL data workflows, database-backed applications, programme reporting tools and reusable business automation to improve information quality and everyday operations.",
   location: "Nairobi, Kenya (UTC+3)",
   phone: "+254 700 845 084",
   emails: {
@@ -38,7 +38,7 @@ export const profile = {
     { value: "10+", label: "Departments supported" },
   ],
   workAuth:
-    "Nairobi-based Kenyan national. Available for Kenya-based roles and international remote opportunities where hiring in Kenya is permitted; relocation subject to work-authorisation requirements.",
+    "Nairobi-based Kenyan national. Available for full-time and part-time Kenya-based, hybrid and international remote opportunities where hiring in Kenya is permitted; relocation subject to work-authorisation requirements.",
 } as const;
 
 export const nav = [
@@ -47,6 +47,7 @@ export const nav = [
   { id: "notes", label: "Notes" },
   { id: "about", label: "About" },
   { id: "contact", label: "Contact" },
+  { id: "services", label: "Services" },
 ] as const;
 
 export const philosophy = [
@@ -136,6 +137,7 @@ export interface Project {
   metric: string;
   caseStudy: string;
   featured: boolean;
+  demoUrl?: string;
   diagram?: DiagramSpec; // flagship systems ship with a stage-by-stage architecture
 }
 
@@ -149,6 +151,24 @@ export interface DiagramSpec {
 }
 
 export const projects: Project[] = [
+  {
+    repo: "kamama-sme-business-automation-toolkit",
+    title: "Kamama SME Business Automation Toolkit",
+    cluster: "Infrastructure",
+    problem: "SMEs need to follow enquiries, quotations, customer payments and stock without duplicating work in disconnected spreadsheets.",
+    architecture: "Next.js, Prisma, SQLite or PostgreSQL; role-scoped workflows, audit trail and encrypted SQLite backups",
+    stack: ["Next.js", "TypeScript", "Prisma", "SQLite", "PostgreSQL", "GitHub Actions"],
+    metric: "v0.3.0 pilot candidate; SQLite, PostgreSQL and browser CI passed",
+    caseStudy: "One configurable foundation serves hardware, real estate, schools, distributors, services and retail. Includes quotation-to-invoice/payment records, inventory alerts, staff controls, CSV and encrypted SQLite recovery. The public demo uses fictional data; private installation and client acceptance are required. No fiscal certification, live payment or automatic outbound messaging is claimed.",
+    featured: true,
+    demoUrl: "https://collins-muchiri.github.io/kamama-sme-business-automation-toolkit/",
+    diagram: { stages: [
+      { label: "Intake", items: ["Enquiry", "Industry configuration"] },
+      { label: "Operations", items: ["Quote", "Invoice", "Payment record"] },
+      { label: "Controls", items: ["Roles", "Stock ledger", "Audit"] },
+      { label: "Reporting", items: ["Dashboard", "CSV", "Backup"] },
+    ] },
+  },
   {
     repo: "responsible-dq-engine",
     title: "Responsible Data Quality Engine",
@@ -202,7 +222,30 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
     metric: "Sales, inventory, reporting and M-Pesa workflows",
     caseStudy: "Independent business-software project covering multi-branch POS, inventory, role-based access, supplier workflows, accounting and payment integration.",
+    featured: true,
+  },
+  {
+    repo: "cloud-data-platform",
+    title: "Cloud Data Engineering Platform",
+    cluster: "Infrastructure",
+    problem: "Programme reporting needs reliable data rather than disconnected spreadsheets.",
+    architecture: "Planned Python ingestion, S3 zones, Glue/Athena, dbt and Power BI architecture",
+    stack: ["Python", "AWS S3", "Athena", "dbt", "Power BI"],
+    metric: "Architecture and course scaffold; implementation in progress",
+    caseStudy: "Independent design and learning project. The repository currently documents architecture and build milestones; deployment, tests and measured performance are not yet claimed.",
     featured: false,
+  },
+  {
+    repo: "humanitarian-meal-bootcamp",
+    title: "Humanitarian MEAL Information Systems",
+    cluster: "AI & Analytics",
+    problem: "Monitoring teams need practical workflows for indicators, digital collection, quality checks and reporting.",
+    architecture: "Scenario-led training simulation with collection tools, reporting and evaluation evidence",
+    stack: ["MEAL", "KoboToolbox", "XLSForm", "Data Quality"],
+    metric: "Published training simulation and course materials",
+    caseStudy: "Project TUMAINI and the MEAL Mastery pathway use synthetic datasets and practice artefacts, not a live humanitarian deployment.",
+    featured: true,
+    demoUrl: "https://collins-muchiri.github.io/humanitarian-meal-bootcamp/",
   },
 ];
 
@@ -272,7 +315,7 @@ export const learningPlatforms: LearningPlatform[] = [
 
 export const timeline = [
   {
-    period: "Sep 2026 - Present",
+    period: "2026 - Present",
     org: "UN Volunteers / UNDP Kenya",
     role: "Online Volunteer, Monitoring & Evaluation (GEF Small Grants Programme)",
     points: [
@@ -281,6 +324,20 @@ export const timeline = [
       "Maintain programme records and reporting trackers to support data quality and audit readiness",
     ],
     tag: "Volunteer",
+  },
+  {
+    period: "Jan 2026 - Present",
+    org: "Binti Rising Initiative CBO",
+    role: "Monitoring & Evaluation Officer",
+    points: ["Manage digital collection, data-quality checks and field ICT support", "Develop Power BI dashboards and support donor reporting and programme documentation"],
+    tag: "NGO",
+  },
+  {
+    period: "Jan 2020 - Present",
+    org: "Kamama Consulting Solutions",
+    role: "Principal Technology Consultant & Founder",
+    points: ["Develop database-backed applications, reporting dashboards and workflow automation", "Support backup, access controls, integrations and technical documentation"],
+    tag: "Consulting",
   },
   {
     period: "Jan 2025 - Jul 2025",
@@ -364,35 +421,7 @@ export const interests = [
  * references and recommendation letters held on file - the About view states
  * this explicitly and offers the originals on request.
  */
-export const testimonials = [
-  {
-    quote:
-      "Collins re-architected how our unit handles records - PostgreSQL access was up 30%, ingestion that took days ran in hours after his Python automation, and 2,000+ sensitive files migrated with zero GDPR findings. He treats UN data governance with the seriousness it demands.",
-    name: "Ms. Alice Ndungu",
-    title: "Supervisor, UNON FMTS Unit",
-    proof: "gaithuru-ndungu@un.org",
-    initials: "AN",
-    work: "Records digitization & GDPR migration",
-  },
-  {
-    quote:
-      "He migrated 520+ public records to PostgreSQL with zero data loss and cut turnaround by 30%. Beyond the numbers, Collins resolved 150+ tickets across five departments with a 95% first-contact rate - county systems were simply more reliable with him on the team.",
-    name: "Mr. James Ndegwa",
-    title: "Dept. Administrator, Nakuru County ICT",
-    proof: "info@nakuru.go.ke · 051-2214142",
-    initials: "JN",
-    work: "County systems migration & IT support",
-  },
-  {
-    quote:
-      "Collins kept campus IT infrastructure running dependably and had a rare gift for mentorship - junior technicians and students gravitated to him because he explains systems clearly and hands over documentation that actually works.",
-    name: "Mr. Victor Rotich",
-    title: "Head of Department IT, PUEA Nakuru Campus",
-    proof: "Tel: 0713-242-910",
-    initials: "VR",
-    work: "Campus IT reliability & mentorship",
-  },
-];
+export const testimonials: { quote: string; name: string; title: string; proof: string; initials: string; work: string }[] = [];
 
 export const projectTypes = [
   "Data Engineering",
@@ -401,9 +430,18 @@ export const projectTypes = [
   "Database Engineering",
   "Cloud Data Platforms",
   "Consulting",
+  "Employment opportunity",
+  "Business Automation",
+  "Sales & Inventory",
+  "Google Workspace Automation",
+  "MEAL Information Systems",
 ] as const;
 
 export const budgetRanges = [
+  "Under KES 10,000",
+  "KES 10,000 - 25,000",
+  "KES 25,000 - 50,000",
+  "KES 50,000+",
   "Under $1,000",
   "$1,000 - $5,000",
   "$5,000 - $15,000",
@@ -412,7 +450,19 @@ export const budgetRanges = [
 ] as const;
 
 export const availability = [
-  "Available immediately for paid roles and project engagements",
-  "Open to Data Engineer, Analytics Engineer and Data Integration roles",
+  "Available immediately for full-time, part-time and project engagements",
+  "Open to information management, analytics, ICT, business systems and software roles",
   "Kenya-based, hybrid and remote opportunities that hire in Kenya",
 ];
+
+export const commercialServices = [
+  { title: "Quotation and customer tracking", type: "Business Automation", setup: 10000, support: 2500, summary: "Enquiry register, quotation tracker and follow-up reminders for one workflow." },
+  { title: "Sales and inventory automation", type: "Sales & Inventory", setup: 25000, support: 5000, summary: "Single-site product catalogue, stock movements, payment records and low-stock alerts." },
+  { title: "Management reporting dashboard", type: "Analytics / Reporting", setup: 15000, support: 3000, summary: "One agreed data source, reconciled measures and a management reporting view." },
+  { title: "Google Workspace workflow automation", type: "Google Workspace Automation", setup: 10000, support: 2500, summary: "One form-to-sheet or approval workflow, with setup and handover instructions." },
+  { title: "NGO data quality and reporting systems", type: "MEAL Information Systems", setup: 30000, support: 5000, summary: "Scoped survey quality checks, reporting workflow and documented remediation." },
+] as const;
+export const toolkitDemo = "https://collins-muchiri.github.io/kamama-sme-business-automation-toolkit/";
+export function topicContactUrl(topic: string) {
+  return "/?tab=contact&topic=" + encodeURIComponent(topic);
+}
