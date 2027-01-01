@@ -186,6 +186,8 @@ export function ProjectDialog({
             </span>
           )}
 
+          {project.demoUrl && <Button variant="outline" asChild><a href={project.demoUrl} target="_blank" rel="noreferrer">Open demo <ExternalLink className="size-3" /></a></Button>}
+
           {/* Print / Save as PDF - renders the branded one-pager via print CSS */}
           <Button
             type="button"
