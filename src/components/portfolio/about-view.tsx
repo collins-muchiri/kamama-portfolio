@@ -4,7 +4,6 @@ import {
   Award,
   GraduationCap,
   Quote,
-  ShieldCheck,
   Sparkles,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
@@ -12,7 +11,6 @@ import {
   certifications,
   education,
   interests,
-  testimonials,
   timeline,
 } from "@/lib/profile-data";
 import { cn } from "@/lib/utils";
@@ -194,50 +192,7 @@ export function AboutView() {
               title="References & Recommendations"
               icon={Quote}
             >
-              <div className="space-y-4">
-                {testimonials.map((t) => (
-                  <figure
-                    key={t.name}
-                    className="group rounded-xl border border-border/70 bg-secondary/30 p-4 transition-all duration-200 hover:border-primary/30 hover:bg-secondary/40"
-                  >
-                    <div className="flex items-start justify-between gap-3">
-                      <Quote
-                        className="size-4 shrink-0 text-primary/70 transition-colors group-hover:text-primary"
-                        aria-hidden="true"
-                      />
-                      <span
-                        className="inline-flex shrink-0 items-center gap-1 rounded-full border border-success/30 bg-success/10 px-2 py-0.5 font-mono text-[10px] text-success-fg"
-                        title="Professional reference held on file"
-                      >
-                        <ShieldCheck className="size-3" aria-hidden="true" />
-                        On file
-                      </span>
-                    </div>
-                    <blockquote className="mt-2.5 text-sm italic leading-relaxed text-muted-foreground">
-                      “{t.quote}”
-                    </blockquote>
-                    <figcaption className="mt-4 flex items-center gap-3 border-t border-border/60 pt-3">
-                      <span
-                        className="flex size-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#F9B872] via-[#F9B872] to-[#7a5c14] font-mono text-xs font-bold text-[#161206] ring-1 ring-[#F9B872]/40"
-                        aria-hidden="true"
-                      >
-                        {t.initials}
-                      </span>
-                      <div className="min-w-0">
-                        <p className="truncate text-sm font-bold text-foreground">{t.name}</p>
-                        <p className="truncate text-xs text-muted-foreground">{t.title}</p>
-                      </div>
-                    </figcaption>
-                    <p className="mt-2 truncate font-mono text-[11px] text-primary" title={`Reference: ${t.proof}`}>
-                      {t.proof}
-                    </p>
-                    <p className="mt-1 text-[11px] text-muted-foreground/70">{t.work}</p>
-                  </figure>
-                ))}
-                <p className="text-[11px] italic text-muted-foreground/70">
-                  Quotes abridged from written professional references - original letters &amp; LinkedIn recommendations available on request.
-                </p>
-              </div>
+              <p className="text-sm text-muted-foreground">Professional reference letters and contact details are available on request, subject to the referee's permission.</p>
             </AboutCard>
           </section>
           </Reveal>
