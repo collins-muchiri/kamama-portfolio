@@ -28,9 +28,233 @@ export interface Note {
   tags: string[];
   excerpt: string;
   sections: NoteSection[];
+  evidenceStatus?: string;
+  sources?: { label: string; url: string }[];
 }
 
 export const notes: Note[] = [
+{
+  "slug": "sme-automation-from-process-to-evidence",
+  "title": "From disconnected records to a traceable SME workflow",
+  "date": "2027-01-01",
+  "readingMinutes": 7,
+  "tags": [
+    "Business automation",
+    "SMEs",
+    "Case study",
+    "Research"
+  ],
+  "excerpt": "A reproducible hardware example shows how enquiry, quotation, invoice, payment and stock can reconcile. The operational impact still needs a client pilot.",
+  "evidenceStatus": "Reproduced with synthetic data; no client impact measured.",
+  "sources": [
+    {
+      "label": "Toolkit case study and method",
+      "url": "https://github.com/collins-muchiri/kamama-sme-business-automation-toolkit/blob/main/docs/CASE_STUDY.md"
+    },
+    {
+      "label": "Executable model tests",
+      "url": "https://github.com/collins-muchiri/kamama-sme-business-automation-toolkit/blob/main/pages/model.test.js"
+    },
+    {
+      "label": "Interactive fictional-data showcase",
+      "url": "https://collins-muchiri.github.io/kamama-sme-business-automation-toolkit/"
+    },
+    {
+      "label": "HM Treasury: evaluation guidance",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Research question and scope",
+      "paragraphs": [
+        "Can a small business connect every customer request to its quotation, receivable, cash record and stock action without duplicating records? The common fragmented workflow is a design hypothesis, not a verified finding for a named business. I built a configurable pilot for this problem rather than claim a real client outcome.",
+        "A successful prototype must preserve issued pricing, prevent duplicate invoices, reconcile money and surface an action when a quote, payment or stock threshold needs attention. Actual efficiency is a separate question."
+      ]
+    },
+    {
+      "heading": "What I solved and why",
+      "paragraphs": [
+        "A customer can enquire before deciding to buy. A quote is not revenue; an invoice creates a receivable; cash is recorded only when a payment has been verified. When those are combined in a single number, an owner cannot distinguish demand from cash flow.",
+        "The design separates the records and links them by stable identity. An issued quote cannot be silently edited. Only an accepted quote can generate one invoice; payments cannot exceed the remaining balance. A stock movement is separate from the sales record and cannot create negative on-hand quantity."
+      ]
+    },
+    {
+      "heading": "How I built and tested it",
+      "paragraphs": [
+        "I map intake, pricing, approval, collection and stock actions, then implement the workflow using common entities and guarded state transitions. Six industry presets change catalogue and contextual fields without maintaining six codebases.",
+        "The private installation uses Next.js, Prisma, SQLite or PostgreSQL, role-based controls and backup facilities. The public demonstration is a distinct static application that runs in memory with fictional data. Regression tests exercise invalid input, independent enquiries, full and partial payments, and inventory and service presets."
+      ],
+      "code": {
+        "language": "bash",
+        "caption": "Reproduce the synthetic workflow and reconciliation checks.",
+        "snippet": "git clone https://github.com/collins-muchiri/kamama-sme-business-automation-toolkit.git\ncd kamama-sme-business-automation-toolkit\nnode --test pages/model.test.js"
+      }
+    },
+    {
+      "heading": "Results from the reproducible hardware sample",
+      "paragraphs": [
+        "Ten roofing sheets at KES 1,250 and two fastener packs at KES 350 produce a KES 13,200 invoice. Initially the sample cash is KES 6,600 and outstanding is KES 6,600. A second sample payment of KES 6,600 brings the outstanding balance to zero while the invoice remains KES 13,200.",
+        "Stock starts at three roofing sheets after a fictional dispatch. Receiving ten raises the quantity to 13 and clears the low-stock alert. Three reminders fall to one: the second enquiry still needs action. A CSV and activity history provide inspection evidence. These are asserted software states, not a measured increase in business revenue."
+      ]
+    },
+    {
+      "heading": "How I would measure actual change",
+      "paragraphs": [
+        "Before deployment, agree with the customer on a baseline window, representative transactions, the definition of a completed request and the target. Log request and quote timestamps, eligible and completed follow-ups, invoice references, payment reconciliation and physical counts, using pseudonymous identifiers.",
+        "For quote turnaround, compare median minutes within comparable cohorts and report sample sizes. For follow-up coverage, divide eligible enquiries contacted by all eligible enquiries. For collection, compare verified cash against amounts invoiced in the same cohort. Missing observations stay missing; a zero denominator is not a zero rate."
+      ]
+    },
+    {
+      "heading": "Limitations and next experiment",
+      "paragraphs": [
+        "A static showcase is not a production system. The private pilot needs security review, local tax/document requirements, suitable backups and client acceptance. Regional rollout requires currency, language and legal workflow validation.",
+        "A before/after pilot can suggest operational improvement but seasonality, staff training and pricing can affect the result. Use matched periods and log confounders. The linked case study provides a blank measurement log; until client records exist, actual time savings, revenue uplift and adoption remain unmeasured."
+      ]
+    }
+  ]
+},
+{
+  "slug": "measuring-sme-automation-impact",
+  "title": "How to measure whether business automation actually works",
+  "date": "2027-01-01",
+  "readingMinutes": 7,
+  "tags": [
+    "Research",
+    "Measurement",
+    "SMEs",
+    "M&E"
+  ],
+  "excerpt": "An evaluation protocol for tracking quote turnaround, follow-up, collection and stock quality without confusing demo behavior with impact.",
+  "evidenceStatus": "Proposed evaluation protocol; not a completed client study.",
+  "sources": [
+    {
+      "label": "Pilot evidence log",
+      "url": "https://github.com/collins-muchiri/kamama-sme-business-automation-toolkit/blob/main/docs/PILOT_EVIDENCE_LOG.csv"
+    },
+    {
+      "label": "Magenta Book evaluation guidance",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book"
+    },
+    {
+      "label": "Magenta Book analytical methods",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Research problem and hypothesis",
+      "paragraphs": [
+        "Installing software is an output. Shorter quote turnaround, fewer missed enquiries and fewer reconciliation discrepancies are outcomes. The research question is whether a defined workflow intervention changes those outcomes for staff and customers, and how much of the change can reasonably be attributed to the intervention.",
+        "My hypothesis is that shared records and validation reduce avoidable re-entry and exceptions. It must be tested, not treated as a sales claim. The evaluation method adapts the Magenta Book distinction between implementation and outcomes to a proportionate SME pilot."
+      ]
+    },
+    {
+      "heading": "Baseline and study design",
+      "paragraphs": [
+        "Interview the owner and staff, map one process, define the unit of observation (for example one complete customer request) and agree the start and end of the event. Collect a baseline for a comparable period before changing anything. Include incomplete and failed transactions in the eligibility register, with a reason for exclusion.",
+        "Use a pre/post comparison with matched work type, complexity, staffing and volume. Where feasible use a parallel comparable workflow that has not yet received the intervention. A baseline is not a guessed value and an after-only dashboard cannot measure improvement."
+      ]
+    },
+    {
+      "heading": "Indicator design and calculation",
+      "paragraphs": [
+        "Quote turnaround is median minutes from complete request to issued quote. Follow-up coverage is the count of eligible enquiries with a documented contact divided by all eligible enquiries. Report the actual numerator and denominator alongside the rate. Stock discrepancy is physical quantity minus ledger quantity for a SKU at a matched count time.",
+        "For a lower-is-better measure with positive baseline, relative reduction equals (baseline minus follow-up) divided by baseline times 100. For percentages, report percentage-point difference. A hypothetical change from 20 to 15 minutes equals 25% reduction; it is an example, not measured Kamama performance."
+      ],
+      "code": {
+        "language": "python",
+        "caption": "Illustrative calculation; None means the comparison is unavailable.",
+        "snippet": "from statistics import median\n\ndef reduction(before, after):\n    if not before or not after:\n        return None\n    b, a = median(before), median(after)\n    return (b-a)/b*100 if b > 0 else None\n\n# Illustrative only, not client observations\nassert reduction([18,20,22], [13,15,17]) == 25.0"
+      }
+    },
+    {
+      "heading": "Evidence register and change control",
+      "paragraphs": [
+        "For each result keep the indicator definition, baseline and follow-up windows, sample count, source extract reference, exclusions, software release SHA, responsible reviewer, target and observed result. Log changes in process, configuration and staff training so that a later analyst can reproduce the comparison.",
+        "For a paid pilot I would reconcile sampled invoices with verified receipts and confirm stock counts with staff. Ask the client to approve publication of aggregate values; retain confidential source records privately. A positive outcome is not accepted merely because a dashboard looks correct."
+      ]
+    },
+    {
+      "heading": "Interpretation and decision",
+      "paragraphs": [
+        "Inspect both the business outcome and acceptance tests. Even if turnaround improves, a higher error rate or failed security control can make deployment unacceptable. Assess time, data quality, staff adoption and a comparison of agreed costs with measured value.",
+        "If sample sizes are small, report them and the uncertainty. Record whether to adopt, adjust, extend the pilot or stop; do not claim causal impact unless the research design supports that claim."
+      ]
+    }
+  ]
+},
+{
+  "slug": "data-quality-evidence-before-donor-reporting",
+  "title": "From field data to defensible reporting: a data quality research design",
+  "date": "2027-01-01",
+  "readingMinutes": 7,
+  "tags": [
+    "MEAL",
+    "Data quality",
+    "Research",
+    "Python"
+  ],
+  "excerpt": "A repeatable approach for detecting defects, documenting remediation and comparing indicator quality before and after an intervention.",
+  "evidenceStatus": "Engineering method and proposed evaluation; no new programme-level impact claimed.",
+  "sources": [
+    {
+      "label": "Responsible Data Quality Engine",
+      "url": "https://github.com/collins-muchiri/responsible-dq-engine"
+    },
+    {
+      "label": "SDG East Africa Insights Pipeline",
+      "url": "https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline"
+    },
+    {
+      "label": "WHO data quality desk review",
+      "url": "https://www.who.int/publications/i/item/9789240047389"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Research question",
+      "paragraphs": [
+        "When a programme merges digital field submissions into reporting, missing required values, duplicate IDs and inconsistent categories can undermine an indicator. The question is how to detect material defects and trace a reported value back to its source without disclosing personal data.",
+        "The WHO desk review offers useful dimensions such as completeness and consistency. This study adapts those dimensions to a synthetic survey and proposes a validation workflow for a real project. It does not establish a programme-wide improvement."
+      ]
+    },
+    {
+      "heading": "What I built",
+      "paragraphs": [
+        "The Responsible Data Quality Engine portfolio repository uses rule-based Python checks on synthetic survey exports and form definitions, severity-ranked findings and masked evidence. The complementary SDG East Africa Insights Pipeline separates raw inputs, transformation, provenance and reporting outputs. I use these artifacts to demonstrate validation before a dashboard is published.",
+        "The workflow is raw file -> schema and identity checks -> quality report -> approved remediation -> rerun -> versioned clean extract -> reporting. Raw data remains unmodified; the rule version, extract ID and report become the audit trail."
+      ]
+    },
+    {
+      "heading": "Worked example and validation method",
+      "paragraphs": [
+        "Suppose a fictitious export contains ten records, two missing required responses and one repeated submission identifier. Completeness is eight of ten records, or 80%, when the specified field is required for all ten. Duplicate-row count is a separate metric; do not subtract it from completeness without a documented denominator rule.",
+        "After remediation, validate again with the same rule version, and inspect whether legitimate records were incorrectly removed. A rule may detect a flag requiring human review, rather than proving a record is wrong."
+      ],
+      "code": {
+        "language": "python",
+        "caption": "Example: field completeness with a defined eligible denominator.",
+        "snippet": "def completeness(rows, key):\n    eligible = [r for r in rows if r['eligible']]\n    if not eligible:\n        return None\n    present = sum(r.get(key) not in (None, '') for r in eligible)\n    return present, len(eligible), 100*present/len(eligible)"
+      }
+    },
+    {
+      "heading": "Track quality and resolution",
+      "paragraphs": [
+        "Record the number received, eligible, accepted, flagged, corrected, excluded and unresolved, with a source identifier and timestamps. Separate total flags from affected unique records. Review severity and spot-check masked evidence against authorized original records.",
+        "Compare repeated weekly extracts with the same rules, but account for varying data collection volume or form versions. Track error rates, completeness, duplicate rate and reporting timeliness. Review false positives with field teams and preserve evidence of approved corrections."
+      ]
+    },
+    {
+      "heading": "Limits and next steps",
+      "paragraphs": [
+        "A synthetic fixture proves behavior for known examples, not completeness of all possible data defects. A real programme evaluation would require approved data access, consent and a sampling plan, a baseline and follow-up with comparable definitions.",
+        "The next practical step is an independent review of rule accuracy and a matched-period evaluation of data correction time. Existing portfolio stories are not a substitute for the underlying verified dataset and calculation record."
+      ]
+    }
+  ]
+},
+
   {
     slug: "idempotent-field-pipelines",
     title: "Ingest Twice, Worry Once: Idempotent Field-Data Pipelines",
