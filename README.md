@@ -148,3 +148,12 @@ Environment variables (never committed):
 ## License
 
 © 2026 Collins Kamama · Kamama Consulting Solutions. All rights reserved.
+
+## Flagship research case studies (January 2027)
+
+- [Responsible Data Quality Engine: preventing invalid field-data releases](https://kamama-portfolio.vercel.app/?tab=notes&n=responsible-data-quality-engine-evidence) ([source evidence](https://github.com/collins-muchiri/responsible-dq-engine/blob/main/docs/EVIDENCE_CASE_STUDY.md)): Executed actual engine on synthetic fixtures (v0.1.0).
+- [East Africa SDG pipeline: when year-on-year change is misleading](https://kamama-portfolio.vercel.app/?tab=notes&n=sdg-east-africa-pipeline-validation) ([source evidence](https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline/blob/main/docs/EVIDENCE_CASE_STUDY.md)): Executed actual feature code with synthetic indicator values; limitations reproduced.
+- [Mbumah Hardware POS and ERP: reconciling stock and sales](https://kamama-portfolio.vercel.app/?tab=notes&n=mbumah-pos-inventory-reconciliation) ([source evidence](https://github.com/collins-muchiri/mbumah-hardware-pos/blob/main/docs/EVIDENCE_CASE_STUDY.md)): Executed standalone SQLite business-invariant reference; POS integration not validated.
+- [Humanitarian MEAL: from raw submissions to accountable indicators](https://kamama-portfolio.vercel.app/?tab=notes&n=humanitarian-meal-data-evidence) ([source evidence](https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/docs/EVIDENCE_CASE_STUDY.md)): Executed read-only analysis of committed synthetic Project TUMAINI training datasets.
+- [SDG knowledge retrieval: establish a baseline before trusting semantic search](https://kamama-portfolio.vercel.app/?tab=notes&n=sdg-knowledge-retrieval-evaluation) ([source evidence](https://github.com/collins-muchiri/sdg-rag-system/blob/main/docs/EVIDENCE_CASE_STUDY.md)): Executed offline lexical baseline; live semantic retrieval and generation not evaluated.
+- [Cloud data engineering: prove the ingestion contract before cloud deployment](https://kamama-portfolio.vercel.app/?tab=notes&n=cloud-data-platform-ingestion-evidence) ([source evidence](https://github.com/collins-muchiri/cloud-data-platform/blob/main/docs/EVIDENCE_CASE_STUDY.md)): Architecture scaffold with executed local ingestion reference; AWS resources not deployed.
