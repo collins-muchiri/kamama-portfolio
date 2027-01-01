@@ -183,6 +183,7 @@ export function ProjectCard({ project, onCaseStudy }: ProjectCardProps) {
             </span>
           )}
 
+          {project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-9 items-center gap-1.5 rounded-md border border-primary/40 bg-primary/10 px-3 py-1.5 text-xs font-medium text-primary">Demo <ExternalLink className="size-3" /></a>}
           {onCaseStudy ? (
             <button
               type="button"

@@ -43,7 +43,7 @@ import {
 } from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
 import { useToast } from "@/hooks/use-toast";
-import { availability, budgetRanges, profile, projectTypes, projects } from "@/lib/profile-data";
+import { availability, budgetRanges, commercialServices, profile, projectTypes, projects } from "@/lib/profile-data";
 import { cn } from "@/lib/utils";
 import { Reveal } from "./reveal";
 
@@ -212,10 +212,12 @@ export function ContactView() {
     const id = window.setTimeout(() => {
       setTopic(title);
       const project = projects.find((p) => p.title === title);
-      form.setValue("projectType", projectTypeForCluster(project?.cluster), {
+      const service = commercialServices.find((p) => p.title === title);
+      const type = title === "Employment opportunity" ? "Employment opportunity" : service?.type ?? (title === "Business automation discovery" || project?.repo === "kamama-sme-business-automation-toolkit" ? "Business Automation" : projectTypeForCluster(project?.cluster));
+      form.setValue("projectType", type, {
         shouldValidate: false,
       });
-      form.setValue("message", prefillMessage(title), { shouldValidate: false });
+      form.setValue("message", title === "Employment opportunity" ? "Hi Collins, I would like to discuss a role at our organisation. Role, location and next steps: " : service ? "Hi Collins, I would like to discuss " + service.title + ". Our current workflow and desired outcome: " : prefillMessage(title), { shouldValidate: false });
     }, 0);
     return () => window.clearTimeout(id);
   }, [form]);
@@ -293,7 +295,7 @@ export function ContactView() {
               Discuss a role or project
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              I am available immediately for Data Engineer, Analytics Engineer, Data Integration and Cloud Data Platform opportunities.
+              I am available for full-time and part-time roles, remote or Kenya-based opportunities, and scoped business automation projects.
             </p>
 
             {topic ? (
@@ -541,8 +543,7 @@ export function ContactView() {
                   </Button>
 
                   <p className="text-xs italic text-muted-foreground/80">
-                    Your project type &amp; budget help me reply with a scoped
-                    answer - not a template.
+                    For employment enquiries, leave project budget blank. For consulting, describe your current process and desired outcome.
                   </p>
                 </form>
               </Form>

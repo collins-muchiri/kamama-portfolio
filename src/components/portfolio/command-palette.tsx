@@ -31,7 +31,7 @@ import {
   CommandSeparator,
   CommandShortcut,
 } from "@/components/ui/command";
-import { profile, projects } from "@/lib/profile-data";
+import { profile, projects, resumePdf } from "@/lib/profile-data";
 import { notes } from "@/lib/notes-data";
 import type { Project } from "@/lib/profile-data";
 import type { TabId } from "./shared";
@@ -42,6 +42,7 @@ const NAV_ITEMS: { tab: TabId; label: string; icon: typeof Home; shortcut: strin
   { tab: "notes", label: "Notes - engineering blog", icon: NotebookPen, shortcut: "3" },
   { tab: "about", label: "About - timeline & references", icon: User, shortcut: "4" },
   { tab: "contact", label: "Contact - start a project", icon: Mail, shortcut: "5" },
+  { tab: "services", label: "Services - business automation", icon: Wrench, shortcut: "6" },
   { tab: "changelog", label: "Changelog - release history", icon: FileText, shortcut: "" },
   { tab: "admin", label: "Admin - lead inbox", icon: Lock, shortcut: "" },
 ];
@@ -209,7 +210,7 @@ export function CommandPalette({
             onSelect={() =>
               run(() => {
                 window.open(
-                  "/resume/Kamama_Curriculum_Vitae_2025.pdf",
+                  resumePdf,
                   "_blank",
                   "noreferrer"
                 );

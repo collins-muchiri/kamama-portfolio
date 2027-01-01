@@ -1,0 +1,112 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3966 >>
+stream
+0.14 0.19 0.24 rg
+0.11 0.28 0.31 rg BT /F2 19 Tf 1 0 0 1 42 798 Tm (MUCHIRI COLLINS KAMAMA) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 773 Tm (DATA SYSTEMS | BUSINESS AUTOMATION | INFORMATION MANAGEMENT) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 756 Tm (Nairobi, Kenya | +254 700 845 084 | kamamamuchiri@yahoo.com) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 740 Tm (github.com/collins-muchiri | kamama-portfolio.vercel.app) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 724 Tm (Full-time and part-time | Local, hybrid and eligible remote roles) Tj ET
+0.11 0.28 0.31 rg BT /F2 11 Tf 1 0 0 1 42 703 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 684 Tm (Business Information Technology graduate with experience across UN, NGO, government, consulting and) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 671 Tm (retail operations. Combines data engineering, analytics, ICT and software delivery with records) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 658 Tm (management, programme monitoring and business process automation.) Tj ET
+0.11 0.28 0.31 rg BT /F2 11 Tf 1 0 0 1 42 637 Tm (CORE SKILLS) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 618 Tm (Python \(pandas, NumPy, scikit-learn\), R, SQL, PostgreSQL, MySQL, MongoDB, ETL, data quality, indexing,) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 605 Tm (backups and recovery. TypeScript, React, Next.js, Node.js, FastAPI, REST APIs, Git, Docker, GitHub) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 592 Tm (Actions.) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 576 Tm (Power BI, Excel, Tableau, KoboToolbox, ODK, XLSForm, indicator tracking, donor reporting; SharePoint,) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 563 Tm (Microsoft 365, Google Workspace, Power Apps and Power Automate.) Tj ET
+0.11 0.28 0.31 rg BT /F2 11 Tf 1 0 0 1 42 542 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 523 Tm (UNDP Kenya / UN Volunteers | Monitoring & Evaluation Support | 2026-present) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 508 Tm (Review grantee narrative and financial documentation, support donor and terminal evaluation reporting,) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 495 Tm (and maintain programme datasets, indicators, deadlines and records.) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 479 Tm (Binti Rising Initiative CBO | Monitoring & Evaluation Officer | Jan 2026-present) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 464 Tm (Manage KoboToolbox/ODK digital collection and data-quality checks; support field ICT tools, develop Power) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 451 Tm (BI dashboards and coordinate programme documentation.) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 435 Tm (United Nations Office at Nairobi | Information Management Assistant Intern | Jan-Jul 2025) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 420 Tm (Optimised PostgreSQL-supported archival data \(1,200+ records\); automated ingestion and validation of 550+) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 407 Tm (records with Python, reducing manual processing time by 15%.) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 391 Tm (Coordinated appraisal and relocation of 2,000+ sensitive records with chain of custody; maintained) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 378 Tm (SharePoint workflows and trained 55+ staff.) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 362 Tm (Kamama Consulting Solutions | Principal Technology Consultant & Founder | Jan 2020-present) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 347 Tm (Develop Python automation, database-backed business applications and reporting dashboards; document) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 334 Tm (workflows, support backups, access controls and REST API integrations.) Tj ET
+0.3 0.4 0.45 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Collins Kamama | Public CV | January 2027 | 1/2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4171 >>
+stream
+0.14 0.19 0.24 rg
+0.11 0.28 0.31 rg BT /F2 19 Tf 1 0 0 1 42 798 Tm (MUCHIRI COLLINS KAMAMA) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 773 Tm (PROFESSIONAL EXPERIENCE \(CONTINUED\)) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 756 Tm (Nakuru County Government | ICT & E-Government Intern | May-Jul 2022) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 741 Tm (Migrated 520+ legacy financial and administrative records to PostgreSQL; automated reporting using Python) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 728 Tm (and Excel. Resolved 150+ ICT issues across five departments.) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 712 Tm (Metro Supermarket Group | Operations Manager & IT Systems Coordinator | Jun 2019-Mar 2022) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 697 Tm (Coordinated digital inventory, POS and financial reporting, supervised 25+ staff and supported supplier) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 684 Tm (coordination and reconciliation.) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 668 Tm (Presbyterian University of East Africa, Nakuru | Technical Training & Systems Specialist) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 653 Tm (Oct-Dec 2017 and Aug-Oct 2018: maintained computers and peripherals, resolved technical issues and) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 640 Tm (delivered IT training to students.) Tj ET
+0.11 0.28 0.31 rg BT /F2 11 Tf 1 0 0 1 42 619 Tm (SELECTED INDEPENDENT PROJECTS) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 600 Tm (Kamama SME Business Automation Toolkit | Next.js, Prisma, PostgreSQL / SQLite) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 585 Tm (Published v0.3.0 pilot candidate: enquiry-to-quotation and payment records, inventory alerts, role-based) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 572 Tm (staff management, PDF and CSV exports, encrypted SQLite backup and restore; SQLite, PostgreSQL and) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 559 Tm (browser CI passed. Public demo uses fictional data.) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 543 Tm (github.com/collins-muchiri/kamama-sme-business-automation-toolkit) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 527 Tm (Responsible Data Quality Engine | Python) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 512 Tm (Local CLI for Kobo/ODK and XLSForm audits with 14 data checks and five form checks, masked evidence and) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 499 Tm (HTML/JSON reports; synthetic samples.) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 483 Tm (UN SDG East Africa Insights Pipeline | Python, pandas) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 468 Tm (Reproducible ingestion, provenance, validation and analytical reporting workflows. Independent portfolio) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 455 Tm (project.) Tj ET
+0.14 0.19 0.24 rg BT /F2 10 Tf 1 0 0 1 42 439 Tm (Mbumah Hardware POS & ERP | Next.js, PostgreSQL) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 424 Tm (Business software project with inventory, sales, reporting and access-control workflows.) Tj ET
+0.11 0.28 0.31 rg BT /F2 11 Tf 1 0 0 1 42 403 Tm (EDUCATION & PROFESSIONAL DEVELOPMENT) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 384 Tm (JKUAT: BBIT, Second Class Honours \(Upper Division\), 2019-2023; Diploma in Information Technology,) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 371 Tm (2017-2019.) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 355 Tm (Cisco Cybersecurity Essentials \(2025\); UN Ethics, Information Security and Fraud Prevention \(2025\);) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 342 Tm (Project Management Essentials \(2023\).) Tj ET
+0.11 0.28 0.31 rg BT /F2 11 Tf 1 0 0 1 42 321 Tm (ADDITIONAL INFORMATION) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 302 Tm (Kenyan citizen. English, Kiswahili; basic French. Available for full-time and part-time employment and) Tj ET
+0.14 0.19 0.24 rg BT /F1 9.6 Tf 1 0 0 1 42 289 Tm (eligible remote work. Professional references available on request.) Tj ET
+0.3 0.4 0.45 rg BT /F1 9 Tf 1 0 0 1 42 30 Tm (Collins Kamama | Public CV | January 2027 | 2/2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000004419 00000 n 
+0000004555 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8777
+%%EOF

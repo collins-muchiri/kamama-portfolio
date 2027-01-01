@@ -42,7 +42,7 @@ export function Footer({ onNavigate }: { onNavigate?: (tab: TabId) => void }) {
             className="block h-6 w-auto shrink-0 dark:hidden"
           />
           <p>
-            © 2026 Collins Kamama · Kamama Consulting Solutions
+            © 2027 Collins Kamama · Kamama Consulting Solutions
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export function Footer({ onNavigate }: { onNavigate?: (tab: TabId) => void }) {
         {/* Zone 3 - stack + socials */}
         <div className="flex items-center gap-3">
           <p className="hidden items-center gap-1.5 sm:flex">
-            <kbd className="rounded border border-border bg-secondary/60 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground" aria-hidden="true">1-5</kbd>
+            <kbd className="rounded border border-border bg-secondary/60 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground" aria-hidden="true">1-6</kbd>
             <span className="text-muted-foreground">to switch views</span>
             <span aria-hidden="true" className="opacity-30">·</span>
             <span>Next.js 16 · Vercel</span>
