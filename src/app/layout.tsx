@@ -19,9 +19,9 @@ const OG_IMAGE = "/og-banner.png";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Muchiri Collins Kamama | AI & Data Systems Engineer",
+  title: "Muchiri Collins Kamama | Data Systems & Business Automation Engineer",
   description:
-    "Portfolio of Muchiri Collins Kamama, a Nairobi-based AI & Data Systems Engineer focused on Python, SQL, PostgreSQL, M&E / MEAL data systems, data quality, governance and applied AI.",
+    "Portfolio of Muchiri Collins Kamama, a Nairobi-based AI & Data Systems Engineer focused on Python, SQL, PostgreSQL, M&E / MEAL data systems, analytics and business automation. Available for employment and scoped consulting.",
   keywords: [
     "Collins Kamama",
     "Kamama Consulting Solutions",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     types: { "application/rss+xml": `${SITE_URL}/feed.xml` },
   },
   openGraph: {
-    title: "Muchiri Collins Kamama | AI & Data Systems Engineer",
+    title: "Muchiri Collins Kamama | Data Systems & Business Automation Engineer",
     description:
       "Python, SQL and PostgreSQL systems, M&E / MEAL programme data workflows, data quality and applied AI prototypes.",
     url: SITE_URL,
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muchiri Collins Kamama | AI & Data Systems Engineering Portfolio",
+    title: "Muchiri Collins Kamama | Data Systems & Business Automation Engineering Portfolio",
     description:
       "AI & Data Systems Engineer · Data Engineering · M&E / MEAL Data Systems · Applied AI - Nairobi, Kenya; available immediately.",
     images: [OG_IMAGE],
