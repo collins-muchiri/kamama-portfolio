@@ -23,6 +23,13 @@ NGOs, government and enterprise across East Africa.
 - [SME Toolkit public demo](https://collins-muchiri.github.io/kamama-sme-business-automation-toolkit/): fictional data. Version 0.3.0 is a local pilot candidate, not certified fiscal software or a hosted private app.
 - Public CV: `public/resume/Collins_Kamama_Public_Resume_2027.pdf`. Existing CVs are retained; referee contacts available only on request.
 
+## Research and evidence notes
+
+- [SME workflow case study](https://kamama-portfolio.vercel.app/?tab=notes&n=sme-automation-from-process-to-evidence): problem, method, reproducible sample results and limits.
+- [Measuring automation impact](https://kamama-portfolio.vercel.app/?tab=notes&n=measuring-sme-automation-impact): baseline, indicator definitions and pilot evaluation.
+- [Data quality research design](https://kamama-portfolio.vercel.app/?tab=notes&n=data-quality-evidence-before-donor-reporting): field data, validation, remediation and evidence.
+- Each new note links sources and labels its evidence status. Historical reported metrics are explicitly distinguished from independently verified outcomes.
+
 ## Technical stack
 
 | Layer | Choice |

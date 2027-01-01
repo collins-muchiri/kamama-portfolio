@@ -21,3 +21,18 @@ test("toolkit is featured with demo and pilot limitations; public CV exists", ()
   assert.ok(existsSync(file));
   assert.ok(readFileSync(file).subarray(0, 4).equals(Buffer.from("%PDF")));
 });
+
+import { notes, getNote } from "../src/lib/notes-data.ts";
+test("research notes provide clear status, methodology, unique slugs and source links", () => {
+  assert.equal(new Set(notes.map(n => n.slug)).size, notes.length);
+  for (const slug of ["sme-automation-from-process-to-evidence", "measuring-sme-automation-impact", "data-quality-evidence-before-donor-reporting"]) {
+    const n = getNote(slug);
+    assert.ok(n?.evidenceStatus && n.sections.length >= 5);
+    assert.ok(n.sources.length >= 3);
+    for (const source of n.sources) assert.equal(new URL(source.url).protocol,"https:");
+    assert.match(n.sections.map(s => s.paragraphs.join(" ")).join(" "), /baseline/i);
+  }
+  const toolkit = projects.find(p => p.repo === "kamama-sme-business-automation-toolkit");
+  assert.match(toolkit.evidenceUrl, /docs\/CASE_STUDY\.md$/);
+  assert.match(toolkit.caseStudy, /Client impact is not measured/);
+});

@@ -123,6 +123,13 @@ export function ProjectDialog({
             </p>
           </section>
 
+          {project.evidenceUrl ? (
+            <section aria-label="Measurement and evidence" className="space-y-2">
+              <h4 className="font-mono text-[11px] uppercase tracking-widest text-primary/80">Measurement and evidence</h4>
+              <a href={project.evidenceUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm text-primary underline underline-offset-4">Read reproducible case study and pilot protocol <ExternalLink className="size-3.5" aria-hidden="true" /></a>
+            </section>
+          ) : null}
+
           {/* Stage diagram */}
           {project.diagram ? (
             <section aria-label="Stage-by-stage architecture">

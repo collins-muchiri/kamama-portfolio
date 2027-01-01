@@ -138,6 +138,7 @@ export interface Project {
   caseStudy: string;
   featured: boolean;
   demoUrl?: string;
+  evidenceUrl?: string;
   diagram?: DiagramSpec; // flagship systems ship with a stage-by-stage architecture
 }
 
@@ -158,8 +159,9 @@ export const projects: Project[] = [
     problem: "SMEs need to follow enquiries, quotations, customer payments and stock without duplicating work in disconnected spreadsheets.",
     architecture: "Next.js, Prisma, SQLite or PostgreSQL; role-scoped workflows, audit trail and encrypted SQLite backups",
     stack: ["Next.js", "TypeScript", "Prisma", "SQLite", "PostgreSQL", "GitHub Actions"],
-    metric: "v0.3.0 pilot candidate; SQLite, PostgreSQL and browser CI passed",
-    caseStudy: "One configurable foundation serves hardware, real estate, schools, distributors, services and retail. Includes quotation-to-invoice/payment records, inventory alerts, staff controls, CSV and encrypted SQLite recovery. The public demo uses fictional data; private installation and client acceptance are required. No fiscal certification, live payment or automatic outbound messaging is claimed.",
+    metric: "Synthetic test: KES 13,200 invoice reconciles to zero outstanding; six presets. Client impact not measured.",
+    caseStudy: "I mapped enquiry, quote approval, invoice, recorded payment and stock movements into a single guarded workflow. Using fictional data in the hardware scenario, KES 6,600 cash plus KES 6,600 outstanding reconciles to a KES 13,200 invoice; a second sample payment clears the balance. Replenishment changes stock from 3 to 13 and clears the stock warning. The test records these transitions, activity and CSV output. A client pilot must compare median quote turnaround, follow-up coverage and stock discrepancies against documented baseline data. Client impact is not measured. No fiscal certification or live payment is claimed.",
+    evidenceUrl: "https://github.com/collins-muchiri/kamama-sme-business-automation-toolkit/blob/main/docs/CASE_STUDY.md",
     featured: true,
     demoUrl: "https://collins-muchiri.github.io/kamama-sme-business-automation-toolkit/",
     diagram: { stages: [
