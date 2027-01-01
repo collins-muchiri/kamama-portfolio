@@ -15,8 +15,6 @@ import {
   Landmark,
   type LucideIcon,
   MapPin,
-  Quote,
-  ShieldCheck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -25,8 +23,9 @@ import {
   profile,
   projects,
   resumePdf,
+  topicContactUrl,
+  toolkitDemo,
   skillCards,
-  testimonials,
   trustLogos,
   type Project,
 } from "@/lib/profile-data";
@@ -78,7 +77,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
           <CardContent className="flex h-full flex-col gap-6 p-6 md:p-8">
             <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
               <MapPin className="size-3.5 text-primary" aria-hidden="true" />
-              AI & Data Systems Engineer · Nairobi, Kenya · UTC+3
+              {profile.role} · Nairobi, Kenya · UTC+3
             </p>
 
             <div className="space-y-4">
@@ -117,7 +116,7 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
               </Button>
               <p className="flex min-h-11 items-center gap-1.5 pl-1 text-xs text-muted-foreground">
                 <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
-                Nairobi, Kenya · Available immediately · Remote / Hybrid roles that hire in Kenya
+                Nairobi, Kenya · Full-time / Part-time · Local, hybrid and remote roles
               </p>
             </div>
 
@@ -219,6 +218,25 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
             </dl>
           </CardContent>
         </Card>
+      </section>
+
+      <section aria-label="Choose your next step" className="grid gap-4 md:grid-cols-2">
+        <Card className="rounded-2xl border-border bg-card"><CardContent className="space-y-4 p-6">
+          <h2 className="text-xl font-bold">For employers</h2>
+          <p className="text-sm text-muted-foreground">Information management, analytics, ICT, business systems and software engineering. Review experience and discuss a full-time or part-time role.</p>
+          <div className="flex flex-wrap gap-2">
+            <Button asChild><a href={topicContactUrl("Employment opportunity")}>Discuss a role <ArrowRight className="size-4" /></a></Button>
+            <Button variant="outline" onClick={() => onNavigate("about")}>Experience & qualifications</Button>
+          </div>
+        </CardContent></Card>
+        <Card className="rounded-2xl border-border bg-card"><CardContent className="space-y-4 p-6">
+          <h2 className="text-xl font-bold">For business clients</h2>
+          <p className="text-sm text-muted-foreground">Kamama Consulting Solutions helps SMEs simplify enquiries, quotations, sales, inventory and reporting with reusable workflows.</p>
+          <div className="flex flex-wrap gap-2">
+            <Button onClick={() => onNavigate("services")}>Explore services <ArrowRight className="size-4" /></Button>
+            <Button variant="outline" asChild><a href={toolkitDemo} target="_blank" rel="noreferrer">Try the demo</a></Button>
+          </div>
+        </CardContent></Card>
       </section>
 
       {/* ── Trust bar ──────────────────────────────────────────────── */}
@@ -349,62 +367,10 @@ export function HomeView({ onNavigate, onDiscuss }: HomeViewProps) {
 
       <LearningPlatformsSection />
 
-      {/* ── Testimonials strip ────────────────────────────────────────── */}
-      <section aria-label="What partners say" className="space-y-4">
-        <SectionHeading
-          kicker="Social proof"
-          title="What partners say"
-          subtitle="Abridged from written professional references - originals available on request."
-        />
-        <div className="grid gap-4 md:grid-cols-3">
-          {testimonials.map((t, i) => (
-            <Reveal key={t.name} delay={i * 0.07} className="h-full">
-              <figure className="group flex h-full flex-col rounded-2xl border border-border bg-card p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-[0_8px_32px_rgba(227,179,65,0.07)] shadow-[0_8px_32px_rgba(31,35,40,0.06)]">
-                <div className="flex items-start justify-between gap-2">
-                  <Quote
-                    className="size-4 shrink-0 text-primary/70 transition-colors group-hover:text-primary"
-                    aria-hidden="true"
-                  />
-                  <span
-                    className="inline-flex shrink-0 items-center gap-1 rounded-full border border-success/30 bg-success/10 px-2 py-0.5 font-mono text-[10px] text-success-fg"
-                    title="Professional reference held on file"
-                  >
-                    <ShieldCheck className="size-3" aria-hidden="true" />
-                    On file
-                  </span>
-                </div>
-                <blockquote className="mb-4 mt-3 line-clamp-4 text-sm italic leading-relaxed text-muted-foreground">
-                  “{t.quote}”
-                </blockquote>
-                <figcaption className="mt-auto flex items-center gap-3 border-t border-border/60 pt-3">
-                  <span
-                    className="flex size-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#F9B872] via-[#F9B872] to-[#7a5c14] font-mono text-xs font-bold text-[#161206] ring-1 ring-[#F9B872]/40"
-                    aria-hidden="true"
-                  >
-                    {t.initials}
-                  </span>
-                  <div className="min-w-0">
-                    <p className="truncate text-sm font-bold text-foreground">{t.name}</p>
-                    <p className="truncate text-xs text-muted-foreground">{t.title}</p>
-                  </div>
-                </figcaption>
-              </figure>
-            </Reveal>
-          ))}
-        </div>
-        <div className="flex justify-center pt-1">
-          <button
-            type="button"
-            onClick={() => onNavigate("about")}
-            className="group inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 text-sm font-medium text-primary transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60"
-          >
-            Read full references in About
-            <ArrowRight
-              className="size-4 transition-transform group-hover:translate-x-1"
-              aria-hidden="true"
-            />
-          </button>
-        </div>
+      <section aria-label="Professional references" className="rounded-2xl border border-border bg-card p-6">
+        <h2 className="text-xl font-bold">Professional references</h2>
+        <p className="mt-2 text-sm text-muted-foreground">Reference letters and professional contacts are available on request, subject to permission.</p>
+        <Button variant="outline" className="mt-4" onClick={() => onNavigate("about")}>Review experience</Button>
       </section>
 
       {/* In-app case study dialog for featured systems */}
