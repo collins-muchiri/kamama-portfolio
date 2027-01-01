@@ -823,6 +823,7 @@ function NoteReader({
 
       {/* Prose */}
       <div ref={proseRef} className="space-y-8 rounded-2xl border border-border bg-card p-6 md:p-9">
+        <div className="rounded-xl border border-border bg-secondary/30 p-4 text-sm leading-relaxed" aria-label="Evidence status"><strong className="block text-foreground">Evidence status</strong><p className="mt-1 text-muted-foreground">{note.evidenceStatus ?? "Historical engineering narrative. Examples and reported performance figures require underlying records and independent verification; do not interpret them as verified client outcomes."}</p></div>
         {note.sections.map((section, i) => (
           <section
             key={section.heading}
@@ -847,6 +848,13 @@ function NoteReader({
           </section>
         ))}
       </div>
+
+      {note.sources?.length ? (
+        <section aria-labelledby="note-sources" className="space-y-3 rounded-2xl border border-border bg-card p-6 md:p-9">
+          <h2 id="note-sources" className="text-lg font-semibold text-foreground">Sources and reproducible evidence</h2>
+          <ul className="space-y-2">{note.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="text-sm text-primary underline underline-offset-4">{source.label}</a></li>)}</ul>
+        </section>
+      ) : null}
 
       {/* Next note */}
       <button
