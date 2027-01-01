@@ -10,6 +10,7 @@ export type TabId =
   | "notes"
   | "about"
   | "contact"
+  | "services"
   | "changelog"
   | "admin";
 
@@ -41,8 +42,6 @@ export function InitialsAvatar() {
 }
 
 const clusterStyles: Record<ProjectCluster, string> = {
-  "Enterprise Blockchain":
-    "border-primary/40 bg-primary/10 text-primary",
   "AI & Analytics": "border-success/40 bg-success/10 text-success-fg",
   "Climate & Civic": "border-warn/40 bg-warn/10 text-warn",
   Infrastructure: "border-border bg-secondary/60 text-muted-foreground",
