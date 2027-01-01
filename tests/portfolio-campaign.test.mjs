@@ -36,3 +36,17 @@ test("research notes provide clear status, methodology, unique slugs and source 
   assert.match(toolkit.evidenceUrl, /docs\/CASE_STUDY\.md$/);
   assert.match(toolkit.caseStudy, /Client impact is not measured/);
 });
+
+
+test("six flagship projects link research and distinguish empirical results from reference experiments", () => {
+  const pairs = [["responsible-dq-engine","responsible-data-quality-engine-evidence"],["un-sdg-east-africa-insights-pipeline","sdg-east-africa-pipeline-validation"],["mbumah-hardware-pos","mbumah-pos-inventory-reconciliation"],["humanitarian-meal-bootcamp","humanitarian-meal-data-evidence"],["sdg-rag-system","sdg-knowledge-retrieval-evaluation"],["cloud-data-platform","cloud-data-platform-ingestion-evidence"]];
+  for (const [repo, slug] of pairs) {
+    const p = projects.find(x => x.repo === repo);
+    const n = getNote(slug);
+    assert.ok(p?.evidenceUrl?.endsWith("/docs/EVIDENCE_CASE_STUDY.md"));
+    assert.ok(n?.evidenceStatus && n.sections.length === 7 && n.sources.length >= 3);
+    assert.equal(n.sources[0].url, p.evidenceUrl);
+    assert.ok(n.sections.some(s => s.heading.includes("Limitations")));
+    assert.ok(n.sections.some(s => s.heading.includes("Observed results")));
+  }
+});
