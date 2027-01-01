@@ -7,7 +7,7 @@
 ---
 
 > **Muchiri Collins Kamama** · AI & Data Systems Engineer · Data Engineering · M&E / MEAL Data Systems · Applied AI
-> Nairobi, Kenya (UTC+3): available for remote ICA contracts globally.
+> Nairobi, Kenya (UTC+3): available for full-time and part-time local, hybrid and eligible remote employment.
 
 Portfolio for **Kamama Consulting Solutions**: applied data science, digital products,
 humanitarian and public-sector technology, and open learning curricula for the UN system,
@@ -15,6 +15,13 @@ NGOs, government and enterprise across East Africa.
 
 **Contact:** [muchiri.collin@aol.com](mailto:muchiri.collin@aol.com) (Founder) ·
 [kamamamuchiri@yahoo.com](mailto:kamamamuchiri@yahoo.com) · +254 700 845 084
+
+## 2027 employment and client journeys
+
+- [Employer enquiries](https://kamama-portfolio.vercel.app/?tab=contact&topic=Employment%20opportunity): role, location and next steps; budget optional.
+- [Business services](https://kamama-portfolio.vercel.app/?tab=services): five scoped service packages, indicative KES setup and monthly support estimates, and discovery enquiry.
+- [SME Toolkit public demo](https://collins-muchiri.github.io/kamama-sme-business-automation-toolkit/): fictional data. Version 0.3.0 is a local pilot candidate, not certified fiscal software or a hosted private app.
+- Public CV: `public/resume/Collins_Kamama_Public_Resume_2027.pdf`. Existing CVs are retained; referee contacts available only on request.
 
 ## Technical stack
 
