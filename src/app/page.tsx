@@ -8,6 +8,7 @@ import { Footer } from "@/components/portfolio/footer";
 import { HomeView } from "@/components/portfolio/home-view";
 import { WorkView } from "@/components/portfolio/work-view";
 import { AboutView } from "@/components/portfolio/about-view";
+import { ServicesView } from "@/components/portfolio/services-view";
 import { ContactView } from "@/components/portfolio/contact-view";
 import { ChangelogView } from "@/components/portfolio/changelog-view";
 import { NotesView } from "@/components/portfolio/notes-view";
@@ -24,6 +25,7 @@ const VALID_TABS: TabId[] = [
   "notes",
   "about",
   "contact",
+  "services",
   "changelog",
   "admin",
 ];
@@ -40,6 +42,7 @@ const TAB_ALIASES: Record<string, TabId> = {
   blog: "notes",
   references: "about",
   hire: "contact",
+  clients: "services",
 };
 
 function readTabFromUrl(): TabId | null {
@@ -114,7 +117,7 @@ export default function Page() {
     window.scrollTo({ top: 0, behavior: "auto" });
   }, [tab]);
 
-  // Keyboard shortcuts: 1-5 switch tabs (nav order). Ignored while typing.
+  // Keyboard shortcuts: 1-6 switch tabs (nav order). Ignored while typing.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
@@ -128,7 +131,7 @@ export default function Page() {
       ) {
         return;
       }
-      const order: TabId[] = ["home", "projects", "notes", "about", "contact"];
+      const order: TabId[] = ["home", "projects", "notes", "about", "contact", "services"];
       const idx = Number(e.key) - 1;
       if (idx >= 0 && idx < order.length) {
         setTab(order[idx]);
@@ -178,6 +181,7 @@ export default function Page() {
                   {tab === "notes" && <NotesView />}
                   {tab === "about" && <AboutView />}
                   {tab === "contact" && <ContactView />}
+                  {tab === "services" && <ServicesView />}
                   {tab === "changelog" && <ChangelogView />}
                   {tab === "admin" && <AdminView />}
                 </motion.div>
