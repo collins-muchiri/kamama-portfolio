@@ -34,6 +34,556 @@ export interface Note {
 
 export const notes: Note[] = [
 {
+  "slug": "responsible-data-quality-engine-evidence",
+  "title": "Responsible Data Quality Engine: preventing invalid field-data releases",
+  "date": "2027-01-01",
+  "readingMinutes": 5,
+  "tags": [
+    "Research",
+    "Evidence",
+    "Data systems"
+  ],
+  "excerpt": "Executed the actual CLI on synthetic survey and form fixtures. It detected 34 findings and blocked the high-risk release gate; estimated remediation is not measured cost savings. Next: independent rule-level precision and recall.",
+  "evidenceStatus": "Executed actual engine on synthetic fixtures (v0.1.0)",
+  "sections": [
+    {
+      "heading": "1. Research question and intended decision",
+      "paragraphs": [
+        "Can repeatable, severity-ranked survey-export and form checks detect known defects and prevent a high-risk dataset from passing a release gate, without exposing raw identifiers?",
+        "MEAL teams often receive duplicate submissions, incomplete fields and poorly configured forms. Manual checking varies by analyst and may expose sensitive data in the review itself."
+      ]
+    },
+    {
+      "heading": "2. Methodology and baseline",
+      "paragraphs": [
+        "Use the committed synthetic demo, run the actual Python CLI twice with identical inputs and different gate thresholds, inspect the machine-readable report, and compare the severity totals to their sum. The independent variable is the release threshold; the outcome is the exit code and finding distribution. No real records or network service is involved."
+      ]
+    },
+    {
+      "heading": "3. Architecture and design choices",
+      "paragraphs": [
+        "Synthetic CSV and XLSForm -> data scanner (R01–R14) and form scanner -> severity-ranked findings -> masked HTML/JSON report -> exit-code release gate. The report adds remediation estimates, not measured labour."
+      ]
+    },
+    {
+      "heading": "4. Reproduce the experiment",
+      "paragraphs": [
+        "Run from the repository root after cloning the published project. Use only fictional data, capture the commit SHA and environment, then compare the observed JSON with the linked baseline. The experiment does not need paid services."
+      ],
+      "code": {
+        "language": "bash",
+        "caption": "Reproduce the published experiment",
+        "snippet": "git clone https://github.com/collins-muchiri/responsible-dq-engine.git\ncd responsible-dq-engine\npython -m pip install -e .\npython docs/evidence_experiment.py"
+      }
+    },
+    {
+      "heading": "5. Observed results and interpretation",
+      "paragraphs": [
+        "34 findings: 8 low, 16 medium, 6 high and 4 critical. High gate returned exit 1; disabled gate returned 0. The engine estimated 124.5 hours and KES 311,250 at KES 2,500/h; these are modelled estimates, not bills or savings."
+      ]
+    },
+    {
+      "heading": "6. Limitations and what has not been proven",
+      "paragraphs": [
+        "The demo intentionally triggers rules; it cannot estimate sensitivity or specificity on real surveys. A count of findings is not a count of distinct people or defects. Privacy and legal-risk mappings require expert review, and masking does not prove anonymisation. No client outcome or compliance certification is claimed."
+      ]
+    },
+    {
+      "heading": "7. Track and validate the next improvement",
+      "paragraphs": [
+        "Create a labelled synthetic defect corpus with independent reviewer agreement; measure precision, recall and false positives per rule. Then compare analyst review times on matched batches, tracking critical findings resolved before release and false-negative review exceptions.",
+        "DQ-01: High-risk gate exit. Baseline: 1 (actual CLI). Proposed target: 1 for all critical-seeded fixtures. Action: Add regression fixtures.",
+        "DQ-02: Rule-level recall. Baseline: Not measured. Proposed target: Agree threshold with data steward. Action: Label independent corpus.",
+        "DQ-03: Median review minutes per 100 rows. Baseline: Not measured. Proposed target: Compare matched manual vs tool batches. Action: Time and record review sessions.",
+        "Record commit SHA, date, baseline, retest, delta, pass/fail, reviewer and evidence link in the repository improvement register. A proposed target is not an observed outcome."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Full research case study",
+      "url": "https://github.com/collins-muchiri/responsible-dq-engine/blob/main/docs/EVIDENCE_CASE_STUDY.md"
+    },
+    {
+      "label": "Experiment code",
+      "url": "https://github.com/collins-muchiri/responsible-dq-engine/blob/main/docs/evidence_experiment.py"
+    },
+    {
+      "label": "Improvement register",
+      "url": "https://github.com/collins-muchiri/responsible-dq-engine/blob/main/docs/improvement_register.csv"
+    },
+    {
+      "label": "WHO data quality desk review",
+      "url": "https://www.who.int/publications/i/item/9789240047389"
+    },
+    {
+      "label": "Engine CLI",
+      "url": "https://github.com/collins-muchiri/responsible-dq-engine/blob/main/src/rdqe/cli.py"
+    },
+    {
+      "label": "CI",
+      "url": "https://github.com/collins-muchiri/responsible-dq-engine/blob/main/.github/workflows/ci.yml"
+    }
+  ]
+},
+{
+  "slug": "sdg-east-africa-pipeline-validation",
+  "title": "East Africa SDG pipeline: when year-on-year change is misleading",
+  "date": "2027-01-01",
+  "readingMinutes": 5,
+  "tags": [
+    "Research",
+    "Evidence",
+    "Data systems"
+  ],
+  "excerpt": "Ran actual feature engineering on five fictional observations. Correct 10% contiguous change, but a two-year gap was also labelled YoY and zero baseline was non-finite. Published a regression and remediation plan; no official indicator or forecasting claim.",
+  "evidenceStatus": "Executed actual feature code with synthetic indicator values; limitations reproduced",
+  "sections": [
+    {
+      "heading": "1. Research question and intended decision",
+      "paragraphs": [
+        "Can a transparent SDG pipeline produce valid comparable changes when country series include missing years and zero baselines?",
+        "Policy analysts need comparability, clear provenance and valid time-series indicators. A plausible trend number can be misleading if periods or denominators differ."
+      ]
+    },
+    {
+      "heading": "2. Methodology and baseline",
+      "paragraphs": [
+        "Use five invented observations across two fictitious country codes and one synthetic indicator. Run the actual compute_features function with contiguous years, a missing year and zero baseline. Compare expected percentage change to reported value and identify non-finite results. Do not interpret these as official SDG estimates."
+      ]
+    },
+    {
+      "heading": "3. Architecture and design choices",
+      "paragraphs": [
+        "Raw archive -> ingestion/provenance -> cleaning (numeric coercion and same-indicator mean imputation) -> feature engineering -> baseline models -> validation -> insight and BI exports. The orchestrator invokes eight stages; this experiment targets features only."
+      ]
+    },
+    {
+      "heading": "4. Reproduce the experiment",
+      "paragraphs": [
+        "Run from the repository root after cloning the published project. Use only fictional data, capture the commit SHA and environment, then compare the observed JSON with the linked baseline. The experiment does not need paid services."
+      ],
+      "code": {
+        "language": "bash",
+        "caption": "Reproduce the published experiment",
+        "snippet": "git clone https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline.git\ncd un-sdg-east-africa-insights-pipeline\npython -m pip install pandas\npython docs/evidence_experiment.py"
+      }
+    },
+    {
+      "heading": "5. Observed results and interpretation",
+      "paragraphs": [
+        "For 100 to 110 over one year, the observed change is 10%. For 110 to 121 over two years, the existing code also outputs 10% under the YoY name. A zero baseline produces a non-finite value, and the first row in each series has no change (2 rows). The synthetic experiment reproduces two interpretation defects."
+      ]
+    },
+    {
+      "heading": "6. Limitations and what has not been proven",
+      "paragraphs": [
+        "No end-to-end ingestion or model evaluation was run. Current indicator-wide mean imputation and risk labels based on the complete group may hide missingness or leak future information in temporal validation. Higher values are not inherently higher risk across SDGs. Official definitions and time series must be verified with metadata and source version."
+      ]
+    },
+    {
+      "heading": "7. Track and validate the next improvement",
+      "paragraphs": [
+        "Preserve observation/imputation flags, explicitly check adjacent years and denominator validity, derive direction from indicator metadata, then add time-based train/test split and leakage tests. Re-run against same fixture before introducing official snapshots.",
+        "SDG-01: Gap labelled YoY. Baseline: 10% reported over 2 years. Proposed target: Missing/flagged unless annualised explicitly. Action: Check year adjacency.",
+        "SDG-02: Zero baseline nonfinite. Baseline: True. Proposed target: None in published output. Action: Flag undefined denominator.",
+        "SDG-03: Metadata/provenance completeness. Baseline: Not measured. Proposed target: 100% published series have source and version. Action: Audit snapshot manifest.",
+        "Record commit SHA, date, baseline, retest, delta, pass/fail, reviewer and evidence link in the repository improvement register. A proposed target is not an observed outcome."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Full research case study",
+      "url": "https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline/blob/main/docs/EVIDENCE_CASE_STUDY.md"
+    },
+    {
+      "label": "Experiment code",
+      "url": "https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline/blob/main/docs/evidence_experiment.py"
+    },
+    {
+      "label": "Improvement register",
+      "url": "https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline/blob/main/docs/improvement_register.csv"
+    },
+    {
+      "label": "UN SDG metadata repository",
+      "url": "https://unstats.un.org/sdgs/metadata/"
+    },
+    {
+      "label": "Feature code",
+      "url": "https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline/blob/main/sdg_ea_pipeline/logic/fe/feature_engineering.py"
+    },
+    {
+      "label": "Cleaning code",
+      "url": "https://github.com/collins-muchiri/un-sdg-east-africa-insights-pipeline/blob/main/sdg_ea_pipeline/logic/cleaning/clean.py"
+    }
+  ]
+},
+{
+  "slug": "mbumah-pos-inventory-reconciliation",
+  "title": "Mbumah Hardware POS and ERP: reconciling stock and sales",
+  "date": "2027-01-01",
+  "readingMinutes": 5,
+  "tags": [
+    "Research",
+    "Evidence",
+    "Business systems"
+  ],
+  "excerpt": "Designed and executed a local transaction reference model: one KES 4,000 sale, duplicate and oversell rejected, correct branch balances. Actual POS concurrency, payments, security and financial reconciliation require integration evidence.",
+  "evidenceStatus": "Executed standalone SQLite business-invariant reference; POS integration not validated",
+  "sections": [
+    {
+      "heading": "1. Research question and intended decision",
+      "paragraphs": [
+        "Can atomic inventory and sale updates preserve branch-specific stock when a payment or checkout is retried or attempted with insufficient stock?",
+        "Multi-branch hardware retailers need reliable stock positions and sales totals, especially when a network retry or a concurrent cashier action risks duplicate sales or overselling."
+      ]
+    },
+    {
+      "heading": "2. Methodology and baseline",
+      "paragraphs": [
+        "Use a synthetic in-memory SQLite model with two branches, a unique sale ID and conditional stock deduction in a single transaction. Start with 20 and 8 units; sell five at KES 800, replay the sale ID, then attempt nine units at the second branch. Compare recorded stock, sale count and total to arithmetic expectations. This is a reference specification, not an invocation of the real application."
+      ]
+    },
+    {
+      "heading": "3. Architecture and design choices",
+      "paragraphs": [
+        "Actual project: Next.js API and role checks -> server-resolved store context -> Prisma and database -> sales, inventory and accounting -> reporting. Reference: transaction -> unique sale insert -> conditional branch stock write -> commit or rollback."
+      ]
+    },
+    {
+      "heading": "4. Reproduce the experiment",
+      "paragraphs": [
+        "Run from the repository root after cloning the published project. Use only fictional data, capture the commit SHA and environment, then compare the observed JSON with the linked baseline. The experiment does not need paid services."
+      ],
+      "code": {
+        "language": "bash",
+        "caption": "Reproduce the published experiment",
+        "snippet": "git clone https://github.com/collins-muchiri/mbumah-hardware-pos.git\ncd mbumah-hardware-pos\npython docs/evidence_experiment.py\n# Actual application integration (requires local isolated test setup):\n# npm install; npm run env:doctor; npm test"
+      }
+    },
+    {
+      "heading": "5. Observed results and interpretation",
+      "paragraphs": [
+        "Reference checkout committed one KES 4,000 sale, reduced A from 20 to 15, kept B at 8, rejected duplicate sale and rejected oversell. Failed operations rolled back. These are model-level invariants, not POS acceptance or production financial results."
+      ]
+    },
+    {
+      "heading": "6. Limitations and what has not been proven",
+      "paragraphs": [
+        "SQLite serial reference cannot validate PostgreSQL concurrency, actual POS transaction boundaries, tenant authorisation, Daraja callback authentication, double-entry posting, returns or fiscal integration. The application README documents broader modules; this experiment does not establish production readiness or regulatory compliance."
+      ]
+    },
+    {
+      "heading": "7. Track and validate the next improvement",
+      "paragraphs": [
+        "Translate the invariant into existing Vitest integration tests on isolated databases. Add concurrent checkout, duplicate payment callback, store isolation, cash drawer and journal balance cases. Measure daily physical stock variance, sale-to-ledger mismatch and reconciliation time during an authorised pilot.",
+        "POS-01: Duplicate sale commits. Baseline: 0 in reference. Proposed target: 0 in actual integration/concurrent tests. Action: Test idempotency keys.",
+        "POS-02: Negative stock. Baseline: 0 in reference. Proposed target: 0 in checkout and returns tests. Action: Exercise concurrent stock deduction.",
+        "POS-03: Stock and cash reconciliation discrepancy. Baseline: Not measured. Proposed target: Agreed pilot tolerance; log exceptions. Action: Compare physical counts vs ledger.",
+        "Record commit SHA, date, baseline, retest, delta, pass/fail, reviewer and evidence link in the repository improvement register. A proposed target is not an observed outcome."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Full research case study",
+      "url": "https://github.com/collins-muchiri/mbumah-hardware-pos/blob/main/docs/EVIDENCE_CASE_STUDY.md"
+    },
+    {
+      "label": "Experiment code",
+      "url": "https://github.com/collins-muchiri/mbumah-hardware-pos/blob/main/docs/evidence_experiment.py"
+    },
+    {
+      "label": "Improvement register",
+      "url": "https://github.com/collins-muchiri/mbumah-hardware-pos/blob/main/docs/improvement_register.csv"
+    },
+    {
+      "label": "Branch workspaces",
+      "url": "https://github.com/collins-muchiri/mbumah-hardware-pos/blob/main/docs/branch-workspaces.md"
+    },
+    {
+      "label": "Application scripts",
+      "url": "https://github.com/collins-muchiri/mbumah-hardware-pos/blob/main/package.json"
+    }
+  ]
+},
+{
+  "slug": "humanitarian-meal-data-evidence",
+  "title": "Humanitarian MEAL: from raw submissions to accountable indicators",
+  "date": "2027-01-01",
+  "readingMinutes": 5,
+  "tags": [
+    "Research",
+    "Evidence",
+    "MEAL"
+  ],
+  "excerpt": "Recomputed the committed fictional PDM data: three exact duplicates, 120 unique submissions and 43 of 81 matched assisted households recorded displaced. Traceable denominator and limitations prevent confusing submissions with reach.",
+  "evidenceStatus": "Executed read-only analysis of committed synthetic Project TUMAINI training datasets",
+  "sections": [
+    {
+      "heading": "1. Research question and intended decision",
+      "paragraphs": [
+        "How does deduplicating submissions and defining the correct household-level denominator change an assistance-reporting indicator?",
+        "Programme teams may confuse submissions with unique households, count duplicate surveys and overstate service reach. A traceable analysis copy protects the raw record while improving reporting."
+      ]
+    },
+    {
+      "heading": "2. Methodology and baseline",
+      "paragraphs": [
+        "Read the committed raw and reference PDM CSVs and baseline register. Compare distinct submission IDs, assert duplicates are exact, verify the reference retains one row per submission, join assisted unique household IDs to baseline and restrict the denominator to known displacement status. Produce aggregate counts only."
+      ]
+    },
+    {
+      "heading": "3. Architecture and design choices",
+      "paragraphs": [
+        "Synthetic baseline register and Kobo-style PDM export -> immutable raw CSV -> DQA decisions and reference copy -> household-level join -> indicator -> decision brief and action tracker. The course includes logframe, data-quality review, feedback, evaluation and learning exercises."
+      ]
+    },
+    {
+      "heading": "4. Reproduce the experiment",
+      "paragraphs": [
+        "Run from the repository root after cloning the published project. Use only fictional data, capture the commit SHA and environment, then compare the observed JSON with the linked baseline. The experiment does not need paid services."
+      ],
+      "code": {
+        "language": "bash",
+        "caption": "Reproduce the published experiment",
+        "snippet": "git clone https://github.com/collins-muchiri/humanitarian-meal-bootcamp.git\ncd humanitarian-meal-bootcamp\npython docs/evidence_experiment.py"
+      }
+    },
+    {
+      "heading": "5. Observed results and interpretation",
+      "paragraphs": [
+        "123 raw submissions became 120 unique submissions (3 exact duplicate rows). Of 81 unique households reporting assistance, all matched the baseline and 43 were recorded displaced (43/81 = 53.09%). This is a descriptive synthetic exercise; it does not imply representativeness or programme impact."
+      ]
+    },
+    {
+      "heading": "6. Limitations and what has not been proven",
+      "paragraphs": [
+        "The reference extract retains unresolved fields and is not ground truth. The unit is household, not submission. The baseline status may not match current status. No sampling weights, real-world coverage inference or causal attribution are justified; no real beneficiaries are represented."
+      ]
+    },
+    {
+      "heading": "7. Track and validate the next improvement",
+      "paragraphs": [
+        "Track unresolved fields, disaggregation gaps and feedback response times in the existing action tracker. Test the analysis with inconsistent duplicates and unmatched IDs, compare two independent reviewers, and measure each stage against a pre-agreed reporting checklist.",
+        "MEAL-01: Exact duplicate rows. Baseline: 3 raw; 0 reference. Proposed target: 0 in analysis copy; raw preserved. Action: Repeat on each synthetic export.",
+        "MEAL-02: Unmatched assisted households. Baseline: 0 of 81. Proposed target: Report all unmatched, investigate before release. Action: Add unmatched fixture.",
+        "MEAL-03: Feedback response within agreed SLA. Baseline: Not measured. Proposed target: Set with programme team. Action: Track response and closure timestamps.",
+        "Record commit SHA, date, baseline, retest, delta, pass/fail, reviewer and evidence link in the repository improvement register. A proposed target is not an observed outcome."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Full research case study",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/docs/EVIDENCE_CASE_STUDY.md"
+    },
+    {
+      "label": "Experiment code",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/docs/evidence_experiment.py"
+    },
+    {
+      "label": "Improvement register",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/docs/improvement_register.csv"
+    },
+    {
+      "label": "Dataset guide",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/tools/data/README_DATASETS.md"
+    },
+    {
+      "label": "Worked examples",
+      "url": "https://github.com/collins-muchiri/humanitarian-meal-bootcamp/blob/main/curriculum/WORKED_EXAMPLES.md"
+    },
+    {
+      "label": "WHO data quality desk review",
+      "url": "https://www.who.int/publications/i/item/9789240047389"
+    }
+  ]
+},
+{
+  "slug": "sdg-knowledge-retrieval-evaluation",
+  "title": "SDG knowledge retrieval: establish a baseline before trusting semantic search",
+  "date": "2027-01-01",
+  "readingMinutes": 5,
+  "tags": [
+    "Research",
+    "Evidence",
+    "Applied AI"
+  ],
+  "excerpt": "Established an offline lexical baseline against labelled fictional questions. Four relevant sources found and one unsupported query returned no result. Found backend/filter validation needs; live semantic ranking and answer grounding are unmeasured.",
+  "evidenceStatus": "Executed offline lexical baseline; live semantic retrieval and generation not evaluated",
+  "sections": [
+    {
+      "heading": "1. Research question and intended decision",
+      "paragraphs": [
+        "Does the SDG retrieval pipeline improve relevant-source recovery over a simple lexical baseline while refusing unsupported queries and preserving source provenance?",
+        "Researchers need relevant passages with verifiable sources rather than plausible ungrounded answers. A semantic search score alone is not evidence that an answer is supported."
+      ]
+    },
+    {
+      "heading": "2. Methodology and baseline",
+      "paragraphs": [
+        "Construct four short invented documents and five labelled queries, including one unsupported query. Rank by distinct matching tokens; break ties deterministically; abstain on zero overlap. Count hit@1 and hit@2 on answerable queries and no-result behaviour for the unsupported query. Freeze the corpus before later comparing semantic retrieval."
+      ]
+    },
+    {
+      "heading": "3. Architecture and design choices",
+      "paragraphs": [
+        "Actual code: FastAPI search router -> Chroma persistent collection -> chunk text with filename, source and SDG metadata -> ranked response. The README also describes PostgreSQL/pgvector and API keys; actual vector module uses Chroma query_texts. Reference experiment uses only local lexical overlap."
+      ]
+    },
+    {
+      "heading": "4. Reproduce the experiment",
+      "paragraphs": [
+        "Run from the repository root after cloning the published project. Use only fictional data, capture the commit SHA and environment, then compare the observed JSON with the linked baseline. The experiment does not need paid services."
+      ],
+      "code": {
+        "language": "bash",
+        "caption": "Reproduce the published experiment",
+        "snippet": "git clone https://github.com/collins-muchiri/sdg-rag-system.git\ncd sdg-rag-system\npython docs/evidence_experiment.py"
+      }
+    },
+    {
+      "heading": "5. Observed results and interpretation",
+      "paragraphs": [
+        "The reference retrieved the labelled source at rank 1 for 4/4 answerable queries (4/4 at rank 2) and returned no result on 1/1 unsupported query. The tiny, easy corpus is a smoke test of the evaluation method, not a benchmark of the live vector model or generated answers."
+      ]
+    },
+    {
+      "heading": "6. Limitations and what has not been proven",
+      "paragraphs": [
+        "The corpus is intentionally small and lexical overlap is strong; metrics will not generalise. The search router appends SDG goal text to the query rather than visibly applying a metadata filter in the inspected path. Distance conversion and zero-distance handling need calibration. No API keys used, no live transport data, no generation or answer-faithfulness test."
+      ]
+    },
+    {
+      "heading": "7. Track and validate the next improvement",
+      "paragraphs": [
+        "Create versioned 50+ source-grounded questions including ambiguity, unsupported questions and SDG filters; compare lexical vs vector retrieval using the identical corpus; assess citation correctness, retrieval recall, abstention and answer support independently. Confirm actual metadata filtering and vector backend configuration before exposure.",
+        "RAG-01: Hit@1 on answerable queries. Baseline: 4/4 lexical reference. Proposed target: Report lexical vs vector on held-out corpus. Action: Expand labelled queries.",
+        "RAG-02: Unsupported query no-result. Baseline: 1/1 lexical reference. Proposed target: Measure abstention and unsupported answers. Action: Add hard negative questions.",
+        "RAG-03: Citation correctness. Baseline: Not measured. Proposed target: Human review with evidence spans. Action: Record source/chunk IDs and reviewer labels.",
+        "Record commit SHA, date, baseline, retest, delta, pass/fail, reviewer and evidence link in the repository improvement register. A proposed target is not an observed outcome."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Full research case study",
+      "url": "https://github.com/collins-muchiri/sdg-rag-system/blob/main/docs/EVIDENCE_CASE_STUDY.md"
+    },
+    {
+      "label": "Experiment code",
+      "url": "https://github.com/collins-muchiri/sdg-rag-system/blob/main/docs/evidence_experiment.py"
+    },
+    {
+      "label": "Improvement register",
+      "url": "https://github.com/collins-muchiri/sdg-rag-system/blob/main/docs/improvement_register.csv"
+    },
+    {
+      "label": "Search router",
+      "url": "https://github.com/collins-muchiri/sdg-rag-system/blob/main/src/api/routers/search.py"
+    },
+    {
+      "label": "Vector store",
+      "url": "https://github.com/collins-muchiri/sdg-rag-system/blob/main/src/core/vector_store.py"
+    },
+    {
+      "label": "NIST AI RMF generative AI profile",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"
+    }
+  ]
+},
+{
+  "slug": "cloud-data-platform-ingestion-evidence",
+  "title": "Cloud data engineering: prove the ingestion contract before cloud deployment",
+  "date": "2027-01-01",
+  "readingMinutes": 5,
+  "tags": [
+    "Research",
+    "Evidence",
+    "Data systems"
+  ],
+  "excerpt": "The platform is a design scaffold. A local ingestion contract accepted two rows, quarantined two, reconciled 20 services and skipped repeated bytes. Cloud deployment, durability, costs and performance are not yet verified.",
+  "evidenceStatus": "Architecture scaffold with executed local ingestion reference; AWS resources not deployed",
+  "sections": [
+    {
+      "heading": "1. Research question and intended decision",
+      "paragraphs": [
+        "Can a repeatable ingestion contract preserve a source checksum, reject invalid or duplicate records and keep aggregate totals unchanged when the same batch is replayed?",
+        "Disconnected programme spreadsheets make reliable measures difficult to reproduce. Scheduled ingestion may also double-count a previously processed file or silently accept invalid rows."
+      ]
+    },
+    {
+      "heading": "2. Methodology and baseline",
+      "paragraphs": [
+        "Feed a four-row fictional CSV through an in-memory reference loader. Hash source bytes with SHA-256, accept unique nonnegative service counts, quarantine duplicate IDs and negative values, and replay the same input. Compare accepted and quarantined counts and reconciled total. No AWS services or paid tools are used."
+      ]
+    },
+    {
+      "heading": "3. Architecture and design choices",
+      "paragraphs": [
+        "Proposed platform: Python ingestion -> S3 bronze and quarantine -> Glue/Athena -> dbt silver/gold -> Power BI; EventBridge/Step Functions orchestration, CloudWatch and IAM controls. Current repository explicitly identifies itself as Week 1 scaffolding. Reference: digest -> manifest check -> validation -> accepted records/quarantine -> aggregate."
+      ]
+    },
+    {
+      "heading": "4. Reproduce the experiment",
+      "paragraphs": [
+        "Run from the repository root after cloning the published project. Use only fictional data, capture the commit SHA and environment, then compare the observed JSON with the linked baseline. The experiment does not need paid services."
+      ],
+      "code": {
+        "language": "bash",
+        "caption": "Reproduce the published experiment",
+        "snippet": "git clone https://github.com/collins-muchiri/cloud-data-platform.git\ncd cloud-data-platform\npython docs/evidence_experiment.py"
+      }
+    },
+    {
+      "heading": "5. Observed results and interpretation",
+      "paragraphs": [
+        "4 input rows; 2 accepted, 2 quarantined, 20 total services. Replaying the same bytes returned already_processed, and the manifest count remained 1. This demonstrates the local data contract only, not cloud orchestration, operational costs or durability."
+      ]
+    },
+    {
+      "heading": "6. Limitations and what has not been proven",
+      "paragraphs": [
+        "The local dictionary and set are process-local and not durable; no crash recovery, concurrent requests, schema drift, S3 permissions, dbt tests or Power BI reconciliation have been verified. The design specifies cloud components, but the platform is not a deployed system."
+      ]
+    },
+    {
+      "heading": "7. Track and validate the next improvement",
+      "paragraphs": [
+        "Define durable manifest state and atomic commit semantics, persist local raw/quarantine/curated outputs and run a crash/retry test; implement dbt tests and reconcile SQL measures locally. Any future cloud deployment needs explicit budget approval and teardown validation.",
+        "CLOUD-01: Duplicate batch accepted. Baseline: 0 in same-process replay. Proposed target: 0 after process restart and retry. Action: Persist manifest.",
+        "CLOUD-02: Rows reconciled. Baseline: 4 = 2 accepted + 2 quarantined. Proposed target: 100% across fixture and restart cases. Action: Capture record-level reason codes.",
+        "CLOUD-03: Cloud spend and freshness. Baseline: Not measured. Proposed target: Budget and SLA agreed before deployment. Action: Add cost and run monitoring.",
+        "Record commit SHA, date, baseline, retest, delta, pass/fail, reviewer and evidence link in the repository improvement register. A proposed target is not an observed outcome."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Full research case study",
+      "url": "https://github.com/collins-muchiri/cloud-data-platform/blob/main/docs/EVIDENCE_CASE_STUDY.md"
+    },
+    {
+      "label": "Experiment code",
+      "url": "https://github.com/collins-muchiri/cloud-data-platform/blob/main/docs/evidence_experiment.py"
+    },
+    {
+      "label": "Improvement register",
+      "url": "https://github.com/collins-muchiri/cloud-data-platform/blob/main/docs/improvement_register.csv"
+    },
+    {
+      "label": "Architecture and milestones",
+      "url": "https://github.com/collins-muchiri/cloud-data-platform/blob/main/README.md"
+    },
+    {
+      "label": "AWS Data Analytics Lens",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/analytics-lens.html"
+    }
+  ]
+},
+{
   "slug": "sme-automation-from-process-to-evidence",
   "title": "From disconnected records to a traceable SME workflow",
   "date": "2027-01-01",
